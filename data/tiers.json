@@ -2271,6 +2271,14 @@
   "since": "2026-11-07",
   "tier": "DNP"
  },
+ "bastian-friedrich-assomo": {
+  "club": "FC Bayern München",
+  "league": "Bundesliga",
+  "name": "Bastian Assomo",
+  "pos": "Forward",
+  "since": "2026-11-28",
+  "tier": null
+ },
  "bazoumana-toure": {
   "club": "Newcastle United FC",
   "league": "English League Players",
@@ -7798,6 +7806,14 @@
   "pos": "Goalkeeper",
   "since": "2026-11-07",
   "tier": "DNP"
+ },
+ "jannes-von-diczelski": {
+  "club": "Hamburger SV",
+  "league": "Bundesliga",
+  "name": "Jannes von Diczelski",
+  "pos": "Forward",
+  "since": "2026-11-28",
+  "tier": null
  },
  "jannik-huth": {
   "club": "Sport-Club Freiburg",
