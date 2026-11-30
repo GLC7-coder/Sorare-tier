@@ -359,6 +359,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "adrian-francisco-perez-monreal": {
+  "club": "Sevilla FC",
+  "league": "LALIGA EA Sports",
+  "name": "Adrián Pérez",
+  "pos": "Forward",
+  "since": "2026-11-30",
+  "tier": null
+ },
  "adrian-molina-colorado": {
   "club": "Rayo Vallecano",
   "league": "LALIGA EA Sports",
@@ -2796,8 +2804,8 @@
   "league": "English League Players",
   "name": "Bukayo Saka",
   "pos": "Midfielder",
-  "since": "2026-11-24",
-  "tier": "STAR"
+  "since": "2026-11-30",
+  "tier": "DNP"
  },
  "cajetan-benjamin-lenz": {
   "club": "TSG Hoffenheim",
@@ -3348,8 +3356,8 @@
   "league": "English League Players",
   "name": "Christos Tzolis",
   "pos": "Forward",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-11-30",
+  "tier": "ROSTER"
  },
  "chuba-akpom": {
   "club": "Ipswich Town FC",
@@ -3364,8 +3372,8 @@
   "league": "English League Players",
   "name": "Noni Madueke",
   "pos": "Forward",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-11-30",
+  "tier": "STAR"
  },
  "clemens-lippmann": {
   "club": "SC Paderborn 07",
@@ -3724,8 +3732,8 @@
   "league": "LALIGA EA Sports",
   "name": "Dani Olmo",
   "pos": "Midfielder",
-  "since": "2026-11-07",
-  "tier": "DNP"
+  "since": "2026-11-30",
+  "tier": "STAR"
  },
  "daniel-raba-antoli": {
   "club": "Valencia CF",
@@ -6036,8 +6044,8 @@
   "league": "LALIGA EA Sports",
   "name": "Gerard Martín",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-11-30",
+  "tier": "ROSTER"
  },
  "gerard-moreno-balaguero": {
   "club": "Villarreal CF",
@@ -6108,8 +6116,8 @@
   "league": "English League Players",
   "name": "Gianluigi Donnarumma",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "GOAT"
+  "since": "2026-11-30",
+  "tier": "STAR"
  },
  "gideon-mensah": {
   "club": "1. FC Köln",
@@ -6276,8 +6284,8 @@
   "league": "Bundesliga",
   "name": "Gregor Kobel",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "GOAT"
+  "since": "2026-11-30",
+  "tier": "STAR"
  },
  "grischa-promel": {
   "club": "VfB Stuttgart",
@@ -8556,8 +8564,8 @@
   "league": "English League Players",
   "name": "Johan Manzambi",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "IMPACT"
+  "since": "2026-11-30",
+  "tier": "STAR"
  },
  "johaneko-louisjean": {
   "club": "Athletic Club",
@@ -11548,8 +11556,8 @@
   "league": "English League Players",
   "name": "Marc Guéhi",
   "pos": "Defender",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-11-30",
+  "tier": "ROSTER"
  },
  "marc-guiu-paz": {
   "club": "RB Leipzig",
