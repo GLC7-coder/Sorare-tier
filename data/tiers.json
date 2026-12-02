@@ -607,6 +607,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "aldiyar-nurgali": {
+  "club": "Levante UD",
+  "league": "LALIGA EA Sports",
+  "name": "Aldiyar Nurgali",
+  "pos": "Forward",
+  "since": "2026-12-02",
+  "tier": null
+ },
  "alec-mathieu-georgen": {
   "club": "FC Lorient",
   "league": "Ligue 1",
@@ -701,6 +709,14 @@
   "name": "Alejandro Laso",
   "pos": "Forward",
   "since": "2026-11-02",
+  "tier": null
+ },
+ "alejandro-minguez-navarro": {
+  "club": "Elche CF",
+  "league": "LALIGA EA Sports",
+  "name": "Alejandro Mínguez",
+  "pos": "Forward",
+  "since": "2026-12-02",
   "tier": null
  },
  "alejandro-moya-grediaga": {
@@ -1100,8 +1116,8 @@
   "league": "Bundesliga",
   "name": "Alphonso Davies",
   "pos": "Defender",
-  "since": "2026-11-27",
-  "tier": "ROSTER"
+  "since": "2026-12-02",
+  "tier": "DNP"
  },
  "altay-bayindir": {
   "club": "RC Celta",
@@ -2351,6 +2367,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "benat-larrea-martin": {
+  "club": "Athletic Club",
+  "league": "LALIGA EA Sports",
+  "name": "Beñat Larrea",
+  "pos": "Defender",
+  "since": "2026-12-02",
+  "tier": null
+ },
  "benat-prados-diaz": {
   "club": "Athletic Club",
   "league": "LALIGA EA Sports",
@@ -2966,6 +2990,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "carlos-ballestero-garcia": {
+  "club": "D. Alavés",
+  "league": "LALIGA EA Sports",
+  "name": "Carlos Ballestero",
+  "pos": "Defender",
+  "since": "2026-12-02",
+  "tier": null
  },
  "carlos-dotor-gonzalez": {
   "club": "Málaga CF",
@@ -4180,8 +4212,8 @@
   "league": "Ligue 1",
   "name": "Désiré Doué",
   "pos": "Forward",
-  "since": "2026-11-24",
-  "tier": "IMPACT"
+  "since": "2026-12-02",
+  "tier": "ROSTER"
  },
  "dexter-oliver": {
   "club": "Manchester City FC",
@@ -6829,6 +6861,14 @@
   "name": "Ibai Aguirre",
   "pos": "Midfielder",
   "since": "2026-11-02",
+  "tier": null
+ },
+ "ibon-martinez-de-aramaiona-bercedo": {
+  "club": "D. Alavés",
+  "league": "LALIGA EA Sports",
+  "name": "Ibón Martinez",
+  "pos": "Defender",
+  "since": "2026-12-02",
   "tier": null
  },
  "ibrahim-gomis": {
@@ -9774,6 +9814,14 @@
   "pos": "Goalkeeper",
   "since": "2026-11-02",
   "tier": "DNP"
+ },
+ "kazunari-kita": {
+  "club": "Real Sociedad",
+  "league": "LALIGA EA Sports",
+  "name": "Kazunari Kita",
+  "pos": "Defender",
+  "since": "2026-12-02",
+  "tier": "ROSTER"
  },
  "keane-lewis-potter": {
   "club": "Brentford FC",
