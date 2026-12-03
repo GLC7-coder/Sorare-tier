@@ -559,6 +559,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "albert-garcia-perez": {
+  "club": "Villarreal CF",
+  "league": "LALIGA EA Sports",
+  "name": "Albert García",
+  "pos": "Forward",
+  "since": "2026-12-03",
+  "tier": null
+ },
  "albert-gronbaek-erlykke": {
   "club": "Hamburger SV",
   "league": "Bundesliga",
@@ -6039,6 +6047,14 @@
   "since": "2026-11-11",
   "tier": "ROSTER"
  },
+ "george-pickford": {
+  "club": "Everton FC",
+  "league": "English League Players",
+  "name": "George Pickford",
+  "pos": "Goalkeeper",
+  "since": "2026-12-03",
+  "tier": null
+ },
  "georges-mikautadze": {
   "club": "Villarreal CF",
   "league": "LALIGA EA Sports",
@@ -10732,8 +10748,8 @@
   "league": "English League Players",
   "name": "Lucá Williams-Barnett",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": null
+  "since": "2026-12-03",
+  "tier": "ROSTER"
  },
  "luca-koleosho": {
   "club": "Paris FC",
