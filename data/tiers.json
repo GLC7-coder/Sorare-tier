@@ -8868,8 +8868,8 @@
   "league": "English League Players",
   "name": "Jordan Pickford",
   "pos": "Goalkeeper",
-  "since": "2026-11-24",
-  "tier": "IMPACT"
+  "since": "2026-12-05",
+  "tier": "ROSTER"
  },
  "jordan-teze": {
   "club": "AS Monaco",
@@ -11046,6 +11046,14 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "luis-magnus-stapelmann": {
+  "club": "1. FC Köln",
+  "league": "Bundesliga",
+  "name": "Luis Stapelmann",
+  "pos": "Defender",
+  "since": "2026-12-05",
+  "tier": null
  },
  "luis-miguel-cruz-hernandez": {
   "club": "Real Club Deportivo de La Coruña",
