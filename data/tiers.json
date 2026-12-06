@@ -2623,14 +2623,6 @@
   "since": "2026-11-05",
   "tier": "ROSTER"
  },
- "bradley-gregory-slade": {
-  "club": "Fulham FC",
-  "league": "English League Players",
-  "name": "Bradley Slade",
-  "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": null
- },
  "bradley-locko": {
   "club": "Stade Brestois 29",
   "league": "Ligue 1",
@@ -6311,6 +6303,14 @@
   "since": "2026-11-11",
   "tier": "ROSTER"
  },
+ "grady-francis-mcdonnell": {
+  "club": "Nottingham Forest FC",
+  "league": "English League Players",
+  "name": "Grady McDonnell",
+  "pos": "Midfielder",
+  "since": "2026-12-06",
+  "tier": null
+ },
  "granit-xhaka": {
   "club": "Sunderland AFC",
   "league": "English League Players",
@@ -9375,6 +9375,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "juan-piera-cuguero": {
+  "club": "Elche CF",
+  "league": "LALIGA EA Sports",
+  "name": "Juan Piera",
+  "pos": "Forward",
+  "since": "2026-12-06",
+  "tier": null
+ },
  "juan-riquelme-angulo-caiced": {
   "club": "Sunderland AFC",
   "league": "English League Players",
@@ -10702,6 +10710,14 @@
   "pos": "Goalkeeper",
   "since": "2026-11-02",
   "tier": "DNP"
+ },
+ "louis-moussier": {
+  "club": "Le Havre AC",
+  "league": "Ligue 1",
+  "name": "Louis Moussier",
+  "pos": "Midfielder",
+  "since": "2026-12-06",
+  "tier": null
  },
  "louis-mouton": {
   "club": "Angers SCO",
@@ -12998,6 +13014,14 @@
   "pos": "Forward",
   "since": "2026-11-04",
   "tier": "DNP"
+ },
+ "mika-karim-khadr": {
+  "club": "FC Schalke 04",
+  "league": "Bundesliga",
+  "name": "Mika Khadr",
+  "pos": "Defender",
+  "since": "2026-12-06",
+  "tier": null
  },
  "mika-marcel-godts": {
   "club": "Paris Saint-Germain",
@@ -17045,6 +17069,14 @@
   "name": "Tajon Buchanan",
   "pos": "Midfielder",
   "since": "2026-11-02",
+  "tier": "ROSTER"
+ },
+ "takato-yamamoto": {
+  "club": "Borussia Dortmund",
+  "league": "Bundesliga",
+  "name": "Takato Yamamoto",
+  "pos": "Midfielder",
+  "since": "2026-12-06",
   "tier": "ROSTER"
  },
  "takefusa-kubo": {
