@@ -2780,8 +2780,8 @@
   "league": "English League Players",
   "name": "Bruno Fernandes",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "bryan-ikemefuna-okoh": {
   "club": "AJ Auxerre",
@@ -4468,16 +4468,16 @@
   "league": "English League Players",
   "name": "Dominik Szoboszlai",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "dorde-petrovic-1999-10-08": {
   "club": "AFC Bournemouth",
   "league": "English League Players",
   "name": "Đorđe Petrović",
   "pos": "Goalkeeper",
-  "since": "2026-11-17",
-  "tier": "IMPACT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "dustin-buck": {
   "club": "Bayer 04 Leverkusen",
@@ -5236,8 +5236,8 @@
   "league": "Ligue 1",
   "name": "Fabián Ruiz",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "IMPACT"
  },
  "fabio-amadu-uri-balde": {
   "club": "RC Strasbourg Alsace",
@@ -5420,8 +5420,8 @@
   "league": "Bundesliga",
   "name": "Felix Nmecha",
   "pos": "Midfielder",
-  "since": "2026-11-09",
-  "tier": "ROSTER"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "felix-keidel": {
   "club": "SV 07 Elversberg",
@@ -5484,8 +5484,8 @@
   "league": "LALIGA EA Sports",
   "name": "Fermín",
   "pos": "Midfielder",
-  "since": "2026-11-24",
-  "tier": "GOAT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "fernando-calero-villa": {
   "club": "Málaga CF",
@@ -5676,8 +5676,8 @@
   "league": "English League Players",
   "name": "Florian Wirtz",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "floyd-samba": {
   "club": "Manchester City FC",
@@ -5900,8 +5900,8 @@
   "league": "English League Players",
   "name": "Gabriel Magalhães",
   "pos": "Defender",
-  "since": "2026-11-24",
-  "tier": "GOAT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "gabriel-fernando-de-jesus": {
   "club": "FC Barcelona",
@@ -6038,14 +6038,6 @@
   "pos": "Midfielder",
   "since": "2026-11-11",
   "tier": "ROSTER"
- },
- "george-pickford": {
-  "club": "Everton FC",
-  "league": "English League Players",
-  "name": "George Pickford",
-  "pos": "Goalkeeper",
-  "since": "2026-12-03",
-  "tier": null
  },
  "georges-mikautadze": {
   "club": "Villarreal CF",
@@ -6332,8 +6324,8 @@
   "league": "Bundesliga",
   "name": "Gregor Kobel",
   "pos": "Goalkeeper",
-  "since": "2026-11-30",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "grischa-promel": {
   "club": "VfB Stuttgart",
@@ -6900,8 +6892,8 @@
   "league": "Bundesliga",
   "name": "Ibrahim Maza",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "IMPACT"
  },
  "ibrahim-mbaye": {
   "club": "Aston Villa FC",
@@ -7684,8 +7676,8 @@
   "league": "Bundesliga",
   "name": "Jamal Musiala",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "DNP"
  },
  "james-garner": {
   "club": "Everton FC",
@@ -7748,8 +7740,8 @@
   "league": "English League Players",
   "name": "James Trafford",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "IMPACT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "james-wright-2004-12-02": {
   "club": "Aston Villa FC",
@@ -8164,8 +8156,8 @@
   "league": "Ligue 1",
   "name": "Jeffrey de Lange",
   "pos": "Goalkeeper",
-  "since": "2026-11-04",
-  "tier": "IMPACT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "jeffrey-gouweleeuw": {
   "club": "FC Augsburg",
@@ -8260,8 +8252,8 @@
   "league": "English League Players",
   "name": "Jeremy Jacquet",
   "pos": "Defender",
-  "since": "2026-11-24",
-  "tier": "ROSTER"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "jeremy-le-douaron": {
   "club": "ESTAC Troyes",
@@ -8596,8 +8588,8 @@
   "league": "Bundesliga",
   "name": "Joey Veerman",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "IMPACT"
  },
  "jofre-carreras-pages": {
   "club": "RCD Espanyol de Barcelona",
@@ -8756,8 +8748,8 @@
   "league": "Bundesliga",
   "name": "Jonas Urbig",
   "pos": "Goalkeeper",
-  "since": "2026-11-16",
-  "tier": "GOAT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "jonathan-asp-jensen": {
   "club": "Real Club Deportivo de La Coruña",
@@ -11052,8 +11044,8 @@
   "league": "Bundesliga",
   "name": "Luis Díaz",
   "pos": "Forward",
-  "since": "2026-11-09",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "luis-jesus-rioja-gonzalez": {
   "club": "Valencia CF",
@@ -11332,8 +11324,8 @@
   "league": "Ligue 1",
   "name": "Maghnes Akliouche",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "ROSTER"
  },
  "maguette-gueye": {
   "club": "Real Racing Club de Santander",
@@ -12100,8 +12092,8 @@
   "league": "English League Players",
   "name": "Martin Ødegaard",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "GOAT"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "martin-ponsot": {
   "club": "OGC Nice",
@@ -12620,8 +12612,8 @@
   "league": "English League Players",
   "name": "Maxim De Cuyper",
   "pos": "Defender",
-  "since": "2026-11-24",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "ROSTER"
  },
  "maxima-adeagan-goffi": {
   "club": "LOSC Lille",
@@ -13868,8 +13860,8 @@
   "league": "English League Players",
   "name": "Nicolas Jackson",
   "pos": "Forward",
-  "since": "2026-11-24",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "ROSTER"
  },
  "nicolas-kocik": {
   "club": "Le Mans FC",
@@ -14772,8 +14764,8 @@
   "league": "Ligue 1",
   "name": "Paris Brunner",
   "pos": "Forward",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "ROSTER"
  },
  "pascal-gross": {
   "club": "Brighton & Hove Albion FC",
@@ -15780,8 +15772,8 @@
   "league": "Ligue 1",
   "name": "Robin Risser",
   "pos": "Goalkeeper",
-  "since": "2026-11-09",
-  "tier": "ROSTER"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "robin-roefs": {
   "club": "Sunderland AFC",
@@ -15852,8 +15844,8 @@
   "league": "LALIGA EA Sports",
   "name": "Rodrigo",
   "pos": "Midfielder",
-  "since": "2026-11-16",
-  "tier": "STAR"
+  "since": "2026-12-07",
+  "tier": "GOAT"
  },
  "rodrigo-marina-parra": {
   "club": "Real Betis",
@@ -17071,14 +17063,6 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
- "takato-yamamoto": {
-  "club": "Borussia Dortmund",
-  "league": "Bundesliga",
-  "name": "Takato Yamamoto",
-  "pos": "Midfielder",
-  "since": "2026-12-06",
-  "tier": "ROSTER"
- },
  "takefusa-kubo": {
   "club": "Real Sociedad",
   "league": "LALIGA EA Sports",
@@ -17564,8 +17548,8 @@
   "league": "Bundesliga",
   "name": "Tom Bischof",
   "pos": "Midfielder",
-  "since": "2026-11-17",
-  "tier": "ROSTER"
+  "since": "2026-12-07",
+  "tier": "STAR"
  },
  "tom-cairney": {
   "club": "Fulham FC",
