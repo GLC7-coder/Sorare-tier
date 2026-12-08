@@ -4212,8 +4212,8 @@
   "league": "Ligue 1",
   "name": "Désiré Doué",
   "pos": "Forward",
-  "since": "2026-12-02",
-  "tier": "ROSTER"
+  "since": "2026-12-08",
+  "tier": "DNP"
  },
  "dexter-oliver": {
   "club": "Manchester City FC",
@@ -6532,8 +6532,8 @@
   "league": "Bundesliga",
   "name": "Harry Kane",
   "pos": "Forward",
-  "since": "2026-11-24",
-  "tier": "IMPACT"
+  "since": "2026-12-08",
+  "tier": "DNP"
  },
  "harry-maguire": {
   "club": "Manchester United FC",
@@ -7732,8 +7732,8 @@
   "league": "English League Players",
   "name": "James Tarkowski",
   "pos": "Defender",
-  "since": "2026-11-24",
-  "tier": "IMPACT"
+  "since": "2026-12-08",
+  "tier": "DNP"
  },
  "james-trafford": {
   "club": "Leeds United FC",
@@ -8366,6 +8366,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "DNP"
+ },
+ "jim-alec-joseph-thwaites": {
+  "club": "Manchester United FC",
+  "league": "English League Players",
+  "name": "Jim Thwaites",
+  "pos": "Midfielder",
+  "since": "2026-12-08",
+  "tier": null
  },
  "jim-allevinah": {
   "club": "Angers SCO",
@@ -14764,8 +14772,8 @@
   "league": "Ligue 1",
   "name": "Paris Brunner",
   "pos": "Forward",
-  "since": "2026-12-07",
-  "tier": "ROSTER"
+  "since": "2026-12-08",
+  "tier": "DNP"
  },
  "pascal-gross": {
   "club": "Brighton & Hove Albion FC",
@@ -15510,6 +15518,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "DNP"
+ },
+ "reece-stafford-munro": {
+  "club": "Manchester United FC",
+  "league": "English League Players",
+  "name": "Reece Munro",
+  "pos": "Defender",
+  "since": "2026-12-08",
+  "tier": null
  },
  "regan-slater": {
   "club": "Hull City AFC",
@@ -17061,6 +17077,14 @@
   "name": "Tajon Buchanan",
   "pos": "Midfielder",
   "since": "2026-11-02",
+  "tier": "ROSTER"
+ },
+ "takato-yamamoto": {
+  "club": "Borussia Dortmund",
+  "league": "Bundesliga",
+  "name": "Takato Yamamoto",
+  "pos": "Midfielder",
+  "since": "2026-12-08",
   "tier": "ROSTER"
  },
  "takefusa-kubo": {
