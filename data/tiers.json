@@ -1879,6 +1879,14 @@
   "since": "2026-11-02",
   "tier": null
  },
+ "archie-lightfoot": {
+  "club": "Sunderland AFC",
+  "league": "English League Players",
+  "name": "Archie Lightfoot",
+  "pos": "Defender",
+  "since": "2026-12-12",
+  "tier": null
+ },
  "arda-guler": {
   "club": "Real Madrid",
   "league": "LALIGA EA Sports",
@@ -3174,6 +3182,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "IMPACT"
+ },
+ "charlie-george-stevens": {
+  "club": "AFC Bournemouth",
+  "league": "English League Players",
+  "name": "Charlie Stevens",
+  "pos": "Midfielder",
+  "since": "2026-12-12",
+  "tier": null
  },
  "charlie-george-walker-smith": {
   "club": "Crystal Palace FC",
@@ -5671,6 +5687,14 @@
   "since": "2026-11-02",
   "tier": "GOAT"
  },
+ "florian-truffert": {
+  "club": "Stade Rennais F.C.",
+  "league": "Ligue 1",
+  "name": "Florian Truffert",
+  "pos": "Midfielder",
+  "since": "2026-12-12",
+  "tier": null
+ },
  "florian-wirtz": {
   "club": "Liverpool FC",
   "league": "English League Players",
@@ -6502,6 +6526,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "harold-william": {
+  "club": "AFC Bournemouth",
+  "league": "English League Players",
+  "name": "Harold William",
+  "pos": "Defender",
+  "since": "2026-12-12",
+  "tier": null
  },
  "harrison-armstrong": {
   "club": "Everton FC",
@@ -11381,6 +11413,14 @@
   "name": "Makar Kotovshchikov",
   "pos": "Forward",
   "since": "2026-11-21",
+  "tier": null
+ },
+ "malcom-dacosta-gonzalez": {
+  "club": "AFC Bournemouth",
+  "league": "English League Players",
+  "name": "Malcom Dacosta",
+  "pos": "Midfielder",
+  "since": "2026-12-12",
   "tier": null
  },
  "malek-el-mala": {
