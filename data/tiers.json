@@ -1124,8 +1124,8 @@
   "league": "Bundesliga",
   "name": "Alphonso Davies",
   "pos": "Defender",
-  "since": "2026-12-02",
-  "tier": "DNP"
+  "since": "2026-12-12",
+  "tier": "ROSTER"
  },
  "altay-bayindir": {
   "club": "RC Celta",
@@ -2740,8 +2740,8 @@
   "league": "Ligue 1",
   "name": "Brice Samba",
   "pos": "Goalkeeper",
-  "since": "2026-11-27",
-  "tier": "ROSTER"
+  "since": "2026-12-12",
+  "tier": "DNP"
  },
  "bright-ede": {
   "club": "Real Club Deportivo de La Coruña",
@@ -5236,8 +5236,8 @@
   "league": "Ligue 1",
   "name": "Fabián Ruiz",
   "pos": "Midfielder",
-  "since": "2026-12-07",
-  "tier": "IMPACT"
+  "since": "2026-12-12",
+  "tier": "DNP"
  },
  "fabio-amadu-uri-balde": {
   "club": "RC Strasbourg Alsace",
@@ -14159,6 +14159,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "noe-le-page": {
+  "club": "Stade Rennais F.C.",
+  "league": "Ligue 1",
+  "name": "Noé Le Page",
+  "pos": "Goalkeeper",
+  "since": "2026-12-12",
+  "tier": null
+ },
  "noe-poillion": {
   "club": "Stade Brestois 29",
   "league": "Ligue 1",
@@ -16062,6 +16070,14 @@
   "pos": "Defender",
   "since": "2026-11-11",
   "tier": "ROSTER"
+ },
+ "ruben-cedric-maurice-lomet": {
+  "club": "Stade Rennais F.C.",
+  "league": "Ligue 1",
+  "name": "Ruben Lomet",
+  "pos": "Defender",
+  "since": "2026-12-12",
+  "tier": null
  },
  "ruben-garcia-santos": {
   "club": "CA Osasuna",
