@@ -423,6 +423,14 @@
   "since": "2026-11-07",
   "tier": "ROSTER"
  },
+ "afner-bernardinho-ca": {
+  "club": "Newcastle United FC",
+  "league": "English League Players",
+  "name": "Afner Cá",
+  "pos": "Forward",
+  "since": "2026-12-13",
+  "tier": null
+ },
  "afonso-bastardo-moreira": {
   "club": "Bayer 04 Leverkusen",
   "league": "Bundesliga",
@@ -3735,6 +3743,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "daniel-john-casey": {
+  "club": "Fulham FC",
+  "league": "English League Players",
+  "name": "Daniel Casey",
+  "pos": "Midfielder",
+  "since": "2026-12-13",
+  "tier": null
+ },
  "daniel-loader": {
   "club": "AJ Auxerre",
   "league": "Ligue 1",
@@ -4543,6 +4559,14 @@
   "since": "2026-11-02",
   "tier": null
  },
+ "ebroni-gnoan": {
+  "club": "Le Havre AC",
+  "league": "Ligue 1",
+  "name": "Ebroni Gnoan",
+  "pos": "Forward",
+  "since": "2026-12-13",
+  "tier": null
+ },
  "edan-diop": {
   "club": "AS Monaco",
   "league": "Ligue 1",
@@ -4662,6 +4686,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "el-hadji-mor-talla-ndiaye": {
+  "club": "Liverpool FC",
+  "league": "English League Players",
+  "name": "Talla Ndiaye",
+  "pos": "Defender",
+  "since": "2026-12-13",
+  "tier": null
  },
  "eli-junior-kroupi": {
   "club": "AFC Bournemouth",
@@ -14063,6 +14095,14 @@
   "since": "2026-11-07",
   "tier": "ROSTER"
  },
+ "nilas-kossi-henriksen-yacubi": {
+  "club": "1. FC Köln",
+  "league": "Bundesliga",
+  "name": "Nilas Yacubi",
+  "pos": "Forward",
+  "since": "2026-12-13",
+  "tier": null
+ },
  "nilson-david-angulo-ramirez": {
   "club": "Sunderland AFC",
   "league": "English League Players",
@@ -17287,6 +17327,14 @@
   "since": "2026-11-04",
   "tier": "ROSTER"
  },
+ "theo-mickael-kevin-folgado": {
+  "club": "Real Sociedad",
+  "league": "LALIGA EA Sports",
+  "name": "Theo Folgado",
+  "pos": "Goalkeeper",
+  "since": "2026-12-13",
+  "tier": null
+ },
  "theo-vermot": {
   "club": "Olympique de Marseille",
   "league": "Ligue 1",
@@ -18510,6 +18558,14 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "yanis-kharbouch": {
+  "club": "ESTAC Troyes",
+  "league": "Ligue 1",
+  "name": "Yanis Kharbouch",
+  "pos": "Midfielder",
+  "since": "2026-12-13",
+  "tier": null
  },
  "yankuba-minteh": {
   "club": "Brighton & Hove Albion FC",
