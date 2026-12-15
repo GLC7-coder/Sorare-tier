@@ -1820,16 +1820,16 @@
   "league": "Bundesliga",
   "name": "Antonio Nusa",
   "pos": "Midfielder",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "GOAT"
  },
  "antonio-joao-pereira-albuquerque-tavares-silva": {
   "club": "AFC Bournemouth",
   "league": "English League Players",
   "name": "António Silva",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "IMPACT"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "antonio-martinez-lopez": {
   "club": "D. Alavés",
@@ -2636,8 +2636,8 @@
   "league": "English League Players",
   "name": "Bradley Barcola",
   "pos": "Forward",
-  "since": "2026-11-05",
-  "tier": "ROSTER"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "bradley-locko": {
   "club": "Stade Brestois 29",
@@ -2948,8 +2948,8 @@
   "league": "English League Players",
   "name": "Caoimhin Kelleher",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "IMPACT"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "carl-klaus": {
   "club": "1. FC Union Berlin",
@@ -3428,8 +3428,8 @@
   "league": "English League Players",
   "name": "Noni Madueke",
   "pos": "Forward",
-  "since": "2026-11-30",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "ROSTER"
  },
  "clemens-lippmann": {
   "club": "SC Paderborn 07",
@@ -5132,8 +5132,8 @@
   "league": "Ligue 1",
   "name": "Esteban Lepaul",
   "pos": "Forward",
-  "since": "2026-11-24",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "GOAT"
  },
  "estevao-willian-almeida-de-oliveira-goncalves": {
   "club": "Chelsea FC",
@@ -5572,8 +5572,8 @@
   "league": "Ligue 1",
   "name": "Ferran Torres",
   "pos": "Forward",
-  "since": "2026-11-05",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "ROSTER"
  },
  "filip-jorgensen": {
   "club": "RC Strasbourg Alsace",
@@ -8892,8 +8892,8 @@
   "league": "Bundesliga",
   "name": "Jonathan Tah",
   "pos": "Defender",
-  "since": "2026-11-11",
-  "tier": "ROSTER"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "jones-el-abdellaoui": {
   "club": "RC Celta",
@@ -10396,8 +10396,8 @@
   "league": "Ligue 1",
   "name": "Lassine Sinayoko",
   "pos": "Forward",
-  "since": "2026-11-09",
-  "tier": "GOAT"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "laurent-abergel": {
   "club": "OGC Nice",
@@ -11718,6 +11718,14 @@
   "pos": "Defender",
   "since": "2026-11-09",
   "tier": "STAR"
+ },
+ "marc-domenech": {
+  "club": "Atlético de Madrid",
+  "league": "LALIGA EA Sports",
+  "name": "Marc Domenech",
+  "pos": "Forward",
+  "since": "2026-12-15",
+  "tier": null
  },
  "marc-guehi": {
   "club": "Manchester City FC",
@@ -13396,8 +13404,8 @@
   "league": "English League Players",
   "name": "Morgan Rogers",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "ROSTER"
  },
  "morgan-sanson": {
   "club": "OGC Nice",
@@ -13700,8 +13708,8 @@
   "league": "Ligue 1",
   "name": "Nathan Ngoy",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-15",
+  "tier": "STAR"
  },
  "nathan-saliba": {
   "club": "Villarreal CF",
@@ -14412,8 +14420,8 @@
   "league": "English League Players",
   "name": "Olivier Boscagli",
   "pos": "Defender",
-  "since": "2026-11-24",
-  "tier": "STAR"
+  "since": "2026-12-15",
+  "tier": "ROSTER"
  },
  "olivier-deman": {
   "club": "SV Werder Bremen",
