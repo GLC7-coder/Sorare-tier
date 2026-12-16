@@ -1011,7 +1011,7 @@
   "club": "Real Madrid",
   "league": "LALIGA EA Sports",
   "name": "Alexis Ciria",
-  "pos": "Midfielder",
+  "pos": "Forward",
   "since": "2026-11-02",
   "tier": null
  },
@@ -3428,8 +3428,8 @@
   "league": "English League Players",
   "name": "Noni Madueke",
   "pos": "Forward",
-  "since": "2026-12-15",
-  "tier": "ROSTER"
+  "since": "2026-12-16",
+  "tier": "IMPACT"
  },
  "clemens-lippmann": {
   "club": "SC Paderborn 07",
@@ -5284,8 +5284,8 @@
   "league": "Ligue 1",
   "name": "Fabián Ruiz",
   "pos": "Midfielder",
-  "since": "2026-12-12",
-  "tier": "DNP"
+  "since": "2026-12-16",
+  "tier": "ROSTER"
  },
  "fabio-amadu-uri-balde": {
   "club": "RC Strasbourg Alsace",
@@ -6132,8 +6132,8 @@
   "league": "LALIGA EA Sports",
   "name": "Gerard Martín",
   "pos": "Defender",
-  "since": "2026-11-30",
-  "tier": "ROSTER"
+  "since": "2026-12-16",
+  "tier": "IMPACT"
  },
  "gerard-moreno-balaguero": {
   "club": "Villarreal CF",
@@ -6956,8 +6956,8 @@
   "league": "Bundesliga",
   "name": "Ibrahim Maza",
   "pos": "Midfielder",
-  "since": "2026-12-07",
-  "tier": "IMPACT"
+  "since": "2026-12-16",
+  "tier": "ROSTER"
  },
  "ibrahim-mbaye": {
   "club": "Aston Villa FC",
@@ -7796,8 +7796,8 @@
   "league": "English League Players",
   "name": "James Tarkowski",
   "pos": "Defender",
-  "since": "2026-12-08",
-  "tier": "DNP"
+  "since": "2026-12-16",
+  "tier": "IMPACT"
  },
  "james-trafford": {
   "club": "Leeds United FC",
@@ -14420,8 +14420,8 @@
   "league": "English League Players",
   "name": "Olivier Boscagli",
   "pos": "Defender",
-  "since": "2026-12-15",
-  "tier": "ROSTER"
+  "since": "2026-12-16",
+  "tier": "IMPACT"
  },
  "olivier-deman": {
   "club": "SV Werder Bremen",
@@ -17934,14 +17934,6 @@
   "pos": "Forward",
   "since": "2026-11-04",
   "tier": "ROSTER"
- },
- "unai-eguiluz-arroyo": {
-  "club": "Athletic Club",
-  "league": "LALIGA EA Sports",
-  "name": "Unai Eguíluz",
-  "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "DNP"
  },
  "unai-lopez-cabrera": {
   "club": "Rayo Vallecano",
