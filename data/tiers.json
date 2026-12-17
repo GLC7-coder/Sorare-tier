@@ -6727,14 +6727,6 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
- "hermann-benny-diandaga-malonga": {
-  "club": "RC Strasbourg Alsace",
-  "league": "Ligue 1",
-  "name": "Hermann Malonga",
-  "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": null
- },
  "hichem-boudaoui": {
   "club": "OGC Nice",
   "league": "Ligue 1",
@@ -18438,6 +18430,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "xabi-campos-pinilla": {
+  "club": "Real Club Deportivo de La Coruña",
+  "league": "LALIGA EA Sports",
+  "name": "Xabi Campos",
+  "pos": "Defender",
+  "since": "2026-12-17",
+  "tier": null
  },
  "xanet-olaiz-ibarzabal": {
   "club": "D. Alavés",
