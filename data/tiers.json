@@ -231,6 +231,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "adam-el-ouali": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Adam El Ouali",
+  "pos": "Midfielder",
+  "since": "2026-12-18",
+  "tier": null
+ },
  "adam-hlozek": {
   "club": "TSG Hoffenheim",
   "league": "Bundesliga",
@@ -2135,6 +2143,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "axel-koukaba": {
+  "club": "Paris Saint-Germain",
+  "league": "Ligue 1",
+  "name": "Axel Koukaba",
+  "pos": "Defender",
+  "since": "2026-12-18",
+  "tier": null
+ },
  "axel-tape-kobrissa": {
   "club": "Levante UD",
   "league": "LALIGA EA Sports",
@@ -3918,6 +3934,14 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "DNP"
+ },
+ "darris-zema": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Darris Zema",
+  "pos": "Midfielder",
+  "since": "2026-12-18",
+  "tier": null
  },
  "darryl-merveil-ombang": {
   "club": "Leeds United FC",
@@ -5903,6 +5927,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "frederic-efuele-ngoyala": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Frédéric Efuele Ngoyala",
+  "pos": "Defender",
+  "since": "2026-12-18",
+  "tier": null
+ },
  "frederik-ronnow": {
   "club": "1. FC Union Berlin",
   "league": "Bundesliga",
@@ -6823,6 +6855,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "hugo-guijarro-parreno": {
+  "club": "Valencia CF",
+  "league": "LALIGA EA Sports",
+  "name": "Hugo Guijarro",
+  "pos": "Midfielder",
+  "since": "2026-12-18",
+  "tier": null
+ },
  "hugo-larsson": {
   "club": "Fulham FC",
   "league": "English League Players",
@@ -6982,6 +7022,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "ibrahim-traore": {
+  "club": "ESTAC Troyes",
+  "league": "Ligue 1",
+  "name": "Ibrahim Traoré",
+  "pos": "Forward",
+  "since": "2026-12-18",
+  "tier": "DNP"
  },
  "ibrahim-yayiya-kante": {
   "club": "Stade Brestois 29",
@@ -17359,6 +17407,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "thibaud-dorian-garondo": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Thibaud-Dorian Garondo",
+  "pos": "Defender",
+  "since": "2026-12-18",
+  "tier": null
+ },
  "thibault-de-smet": {
   "club": "Paris FC",
   "league": "Ligue 1",
@@ -18294,6 +18350,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "wassim-dardake": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Wassim Dardake",
+  "pos": "Forward",
+  "since": "2026-12-18",
+  "tier": null
  },
  "wataru-endo": {
   "club": "Liverpool FC",
