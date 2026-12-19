@@ -391,6 +391,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "adrian-riquelme-gonzalez": {
+  "club": "Getafe CF",
+  "league": "LALIGA EA Sports",
+  "name": "Adrián Riquelme",
+  "pos": "Midfielder",
+  "since": "2026-12-19",
+  "tier": null
+ },
  "adrian-rodriguez-gimenez": {
   "club": "D. Alavés",
   "league": "LALIGA EA Sports",
@@ -1565,6 +1573,14 @@
   "name": "Ángel Arcos",
   "pos": "Forward",
   "since": "2026-11-02",
+  "tier": null
+ },
+ "angel-carvajal-garcia": {
+  "club": "Real Madrid",
+  "league": "LALIGA EA Sports",
+  "name": "Ángel Carvajal",
+  "pos": "Forward",
+  "since": "2026-12-19",
   "tier": null
  },
  "angel-daniel-garcia": {
@@ -10819,7 +10835,7 @@
   "club": "Le Havre AC",
   "league": "Ligue 1",
   "name": "Louis Moussier",
-  "pos": "Midfielder",
+  "pos": "Forward",
   "since": "2026-12-06",
   "tier": null
  },
@@ -12444,14 +12460,6 @@
   "league": "Ligue 1",
   "name": "Mathis Clement",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": null
- },
- "mathis-laine": {
-  "club": "Stade Brestois 29",
-  "league": "Ligue 1",
-  "name": "Mathis Lainé",
-  "pos": "Forward",
   "since": "2026-11-02",
   "tier": null
  },
@@ -14460,8 +14468,8 @@
   "league": "English League Players",
   "name": "Olivier Boscagli",
   "pos": "Defender",
-  "since": "2026-12-16",
-  "tier": "IMPACT"
+  "since": "2026-12-19",
+  "tier": "ROSTER"
  },
  "olivier-deman": {
   "club": "SV Werder Bremen",
@@ -14646,6 +14654,14 @@
   "pos": "Defender",
   "since": "2026-11-04",
   "tier": "ROSTER"
+ },
+ "oscar-naasei-oppong": {
+  "club": "Real Madrid",
+  "league": "LALIGA EA Sports",
+  "name": "Oscar Naasei",
+  "pos": "Defender",
+  "since": "2026-12-19",
+  "tier": null
  },
  "oscar-valentin-martin-luengo": {
   "club": "Rayo Vallecano",
@@ -17287,6 +17303,14 @@
   "since": "2026-11-02",
   "tier": "IMPACT"
  },
+ "tate-ferdinand": {
+  "club": "Brighton & Hove Albion FC",
+  "league": "English League Players",
+  "name": "Tate Ferdinand",
+  "pos": "Defender",
+  "since": "2026-12-19",
+  "tier": null
+ },
  "tatsuhiro-sakamoto": {
   "club": "Coventry City FC",
   "league": "English League Players",
@@ -18627,7 +18651,7 @@
   "club": "ESTAC Troyes",
   "league": "Ligue 1",
   "name": "Yanis Kharbouch",
-  "pos": "Midfielder",
+  "pos": "Forward",
   "since": "2026-12-13",
   "tier": null
  },
