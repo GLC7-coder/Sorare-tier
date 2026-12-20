@@ -55,6 +55,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "abdelhak-ben-idder": {
+  "club": "OGC Nice",
+  "league": "Ligue 1",
+  "name": "Abdelhak Idder",
+  "pos": "Defender",
+  "since": "2026-12-20",
+  "tier": null
+ },
  "abdelhamid-ait-boudlal": {
   "club": "Stade Rennais F.C.",
   "league": "Ligue 1",
@@ -86,6 +94,14 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "STAR"
+ },
+ "abdine-toholin": {
+  "club": "Angers SCO",
+  "league": "Ligue 1",
+  "name": "Abdine Toholin",
+  "pos": "Defender",
+  "since": "2026-12-20",
+  "tier": null
  },
  "abdoul-bamo-meite": {
   "club": "Olympique de Marseille",
@@ -1126,6 +1142,14 @@
   "pos": "Goalkeeper",
   "since": "2026-11-02",
   "tier": "STAR"
+ },
+ "alix-hugon": {
+  "club": "Angers SCO",
+  "league": "Ligue 1",
+  "name": "Alix Hugon",
+  "pos": "Defender",
+  "since": "2026-12-20",
+  "tier": null
  },
  "aljoscha-kemlein": {
   "club": "1. FC Union Berlin",
@@ -11071,6 +11095,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "lucas-leaudais": {
+  "club": "FC Lorient",
+  "league": "Ligue 1",
+  "name": "Lucas Leaudais",
+  "pos": "Defender",
+  "since": "2026-12-20",
+  "tier": null
+ },
  "lucas-lopes-beraldo": {
   "club": "Paris Saint-Germain",
   "league": "Ligue 1",
@@ -12950,6 +12982,14 @@
   "pos": "Midfielder",
   "since": "2026-11-07",
   "tier": "ROSTER"
+ },
+ "michael-akinjogunla": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Michael Akinjogunla",
+  "pos": "Defender",
+  "since": "2026-12-20",
+  "tier": null
  },
  "michael-amir-richardson": {
   "club": "Le Havre AC",
@@ -17366,6 +17406,14 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "thao-mouapa-mwa-meuraillo": {
+  "club": "Stade Rennais F.C.",
+  "league": "Ligue 1",
+  "name": "Thâo Mouapa",
+  "pos": "Goalkeeper",
+  "since": "2026-12-20",
+  "tier": null
  },
  "theo-collin": {
   "club": "Toulouse FC",
