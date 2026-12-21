@@ -664,3 +664,405 @@ date,slug,joueur,club,championnat,ancien_tier,nouveau_tier,possede
 2026-12-16,james-tarkowski,James Tarkowski,Everton FC,English League Players,DNP,IMPACT,
 2026-12-16,ibrahim-maza,Ibrahim Maza,Bayer 04 Leverkusen,Bundesliga,IMPACT,ROSTER,
 2026-12-19,olivier-boscagli,Olivier Boscagli,Brighton & Hove Albion FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,emmanuel-junior-biumla-bayiha,Emmanuel Biumla,Angers SCO,Ligue 1,DNP,ROSTER,oui
+2026-12-21,marius-louar,Marius Louãr,Angers SCO,Ligue 1,DNP,ROSTER,oui
+2026-12-21,telli-siwe,Telli Siwe,AJ Auxerre,Ligue 1,ROSTER,IMPACT,
+2026-12-21,egil-selvik,Egil Selvik,Stade Brestois 29,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,lucas-tousart,Lucas Tousart,Stade Brestois 29,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,tolikpaley-luc-evrad-zogbe,Luck Zogbé,Stade Brestois 29,Ligue 1,DNP,ROSTER,oui
+2026-12-21,joris-chotard,Joris Chotard,Stade Brestois 29,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,ismail-bouneb,Ismaïl Bouneb,Le Havre AC,Ligue 1,DNP,ROSTER,oui
+2026-12-21,elias-jelert-kristensen,Elias Jelert,Le Havre AC,Ligue 1,DNP,ROSTER,oui
+2026-12-21,vincent-julien-sasso,Vincent Sasso,Le Havre AC,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,florian-sotoca,Florian Sotoca,RC Lens,Ligue 1,ROSTER,IMPACT,
+2026-12-21,pierre-ismaelo-ganiou,Pierre-Ismaëlo Ganiou,RC Lens,Ligue 1,DNP,ROSTER,
+2026-12-21,jhoanner-stalin-chavez-quintero,Jhoanner Chávez,RC Lens,Ligue 1,DNP,ROSTER,oui
+2026-12-21,abdallah-dipo-sima,Abdallah Sima,RC Lens,Ligue 1,DNP,ROSTER,
+2026-12-21,ayase-ueda,Ayase Ueda,LOSC Lille,Ligue 1,DNP,ROSTER,oui
+2026-12-21,arthur-ebong-avon,Arthur Avom,FC Lorient,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,nosa-edward-obaretin,Nosa Obaretin,FC Lorient,Ligue 1,DNP,ROSTER,
+2026-12-21,alec-mathieu-georgen,Alec Georgen,FC Lorient,Ligue 1,DNP,ROSTER,oui
+2026-12-21,sadibou-sane,Sadibou Sané,AS Monaco,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,folarin-balogun,Folarin Balogun,AS Monaco,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,matthis-abline,Matthis Abline,AS Monaco,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,stanis-idumbo-muzambo,Stanis Idumbo,AS Monaco,Ligue 1,DNP,ROSTER,oui
+2026-12-21,mohamed-el-amine-amoura,Mohammed Amoura,OGC Nice,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,morgan-sanson,Morgan Sanson,OGC Nice,Ligue 1,DNP,ROSTER,oui
+2026-12-21,ali-abdi,Ali Abdi,OGC Nice,Ligue 1,DNP,ROSTER,
+2026-12-21,remy-descamps,Rémy Descamps,Olympique Lyonnais,Ligue 1,DNP,ROSTER,oui
+2026-12-21,tanner-tessmann,Tanner Tessmann,Olympique Lyonnais,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,remi-stephane-himbert,Rémi Himbert,Olympique Lyonnais,Ligue 1,DNP,ROSTER,oui
+2026-12-21,naif-aguerd,Nayef Aguerd,Olympique de Marseille,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,marcos-aoas-correa,Marquinhos,Paris Saint-Germain,Ligue 1,DNP,IMPACT,oui
+2026-12-21,senny-mayulu,Senny Mayulu,Paris Saint-Germain,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,william-joel-pacho-tenorio,Willian Pacho,Paris Saint-Germain,Ligue 1,ROSTER,IMPACT,
+2026-12-21,nanitamo-jonathan-ikone,Jonathan Ikoné,Paris FC,Ligue 1,DNP,ROSTER,oui
+2026-12-21,diego-coppola,Diego Coppola,Paris FC,Ligue 1,ROSTER,IMPACT,
+2026-12-21,boulaye-dia,Boulaye Dia,Stade Rennais F.C.,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,arnaud-nordin,Arnaud Nordin,Stade Rennais F.C.,Ligue 1,DNP,ROSTER,oui
+2026-12-21,sebastian-szymanski,Sebastian Szymański,Stade Rennais F.C.,Ligue 1,ROSTER,IMPACT,oui
+2026-12-21,elias-alexander-legendre-quinonez,Elías Legendre,Stade Rennais F.C.,Ligue 1,DNP,ROSTER,
+2026-12-21,kilian-belazzoug,Kilian Belazzoug,Stade Rennais F.C.,Ligue 1,DNP,ROSTER,oui
+2026-12-21,mateo-del-blanco,Mateo del Blanco,RC Strasbourg Alsace,Ligue 1,DNP,ROSTER,
+2026-12-21,anis-ouzenadji,Anis Ouzenadji,ESTAC Troyes,Ligue 1,DNP,IMPACT,oui
+2026-12-21,uchenna-ogundu,Uchenna Ogundu,FC Augsburg,Bundesliga,DNP,ROSTER,
+2026-12-21,young-woo-seol,Seol Young-Woo,FC Augsburg,Bundesliga,DNP,ROSTER,
+2026-12-21,christian-michel-kofane,Christian Kofane,Bayer 04 Leverkusen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,loic-bade,Loïc Badé,Bayer 04 Leverkusen,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,moussa-diaby,Moussa Diaby,Bayer 04 Leverkusen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,jarell-quansah-2003-01-29,Jarell Quansah,Bayer 04 Leverkusen,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,guela-doue,Guela Doué,Bayer 04 Leverkusen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,miguel-gutierrez-ortega,Miguel Gutiérrez,Bayer 04 Leverkusen,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,nathan-tella,Nathan Tella,Bayer 04 Leverkusen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,mark-flekken,Mark Flekken,Bayer 04 Leverkusen,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,sven-ulreich,Sven Ulreich,FC Bayern München,Bundesliga,DNP,IMPACT,oui
+2026-12-21,hiroki-ito,Hiroki Ito,FC Bayern München,Bundesliga,DNP,ROSTER,oui
+2026-12-21,sacha-boey,Sacha Boey,FC Bayern München,Bundesliga,DNP,ROSTER,oui
+2026-12-21,josip-stanisic,Josip Stanišić,FC Bayern München,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,filippo-calixte-mane,Filippo Mané,Borussia Dortmund,Bundesliga,DNP,ROSTER,
+2026-12-21,alexander-meyer,Alexander Meyer,Borussia Dortmund,Bundesliga,DNP,ROSTER,oui
+2026-12-21,maximilian-beier,Maximilian Beier,Borussia Dortmund,Bundesliga,ROSTER,IMPACT,
+2026-12-21,florian-neuhaus,Florian Neuhaus,Borussia Mönchengladbach,Bundesliga,ROSTER,IMPACT,
+2026-12-21,jeremiaha-maluze,Jeremiaha Maluze,Eintracht Frankfurt,Bundesliga,DNP,ROSTER,
+2026-12-21,noah-yanis-darvich,Noah Darvich,SV 07 Elversberg,Bundesliga,DNP,ROSTER,oui
+2026-12-21,tom-zimmerschied,Tom Zimmerschied,SV 07 Elversberg,Bundesliga,DNP,ROSTER,oui
+2026-12-21,philipp-lienhart,Philipp Lienhart,Sport-Club Freiburg,Bundesliga,ROSTER,IMPACT,
+2026-12-21,rihito-yamamoto,Rihito Yamamoto,Sport-Club Freiburg,Bundesliga,DNP,ROSTER,
+2026-12-21,christian-gunter,Christian Günter,Sport-Club Freiburg,Bundesliga,DNP,ROSTER,
+2026-12-21,mio-backhaus,Mio Backhaus,Sport-Club Freiburg,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,nicolas-capaldo,Nicolás Capaldo,Hamburger SV,Bundesliga,DNP,ROSTER,oui
+2026-12-21,vladimir-coufal,Vladimír Coufal,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,
+2026-12-21,robin-hranac,Robin Hranáč,TSG Hoffenheim,Bundesliga,DNP,ROSTER,oui
+2026-12-21,fisnik-asllani,Fisnik Asllani,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,alexander-prass,Alexander Prass,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,leon-avdullahu,Leon Avdullahu,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,ozan-muhammed-kabak,Ozan Kabak,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,
+2026-12-21,bambase-conte,Bambasé Conté,TSG Hoffenheim,Bundesliga,DNP,ROSTER,
+2026-12-21,adam-hlozek,Adam Hložek,TSG Hoffenheim,Bundesliga,ROSTER,IMPACT,
+2026-12-21,patrick-wimmer,Patrick Wimmer,TSG Hoffenheim,Bundesliga,DNP,ROSTER,
+2026-12-21,ron-robert-zieler,Ron-Robert Zieler,1. FC Köln,Bundesliga,DNP,ROSTER,oui
+2026-12-21,gian-luca-waldschmidt,Luca Waldschmidt,1. FC Köln,Bundesliga,DNP,ROSTER,
+2026-12-21,ragnar-ache,Ragnar Ache,1. FC Köln,Bundesliga,DNP,ROSTER,oui
+2026-12-21,malek-el-mala,Malek El Mala,1. FC Köln,Bundesliga,DNP,ROSTER,
+2026-12-21,jahmai-simpson-pusey,Jahmai Simpson-Pusey,1. FC Köln,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,gideon-mensah,Gideon Mensah,1. FC Köln,Bundesliga,DNP,ROSTER,oui
+2026-12-21,borna-sosa,Borna Sosa,1. FC Köln,Bundesliga,ROSTER,IMPACT,oui
+2026-12-21,deniz-zeitler,Deniz Zeitler,SC Paderborn 07,Bundesliga,DNP,ROSTER,oui
+2026-12-21,jonah-benedict-sticker,Jonah Sticker,SC Paderborn 07,Bundesliga,DNP,ROSTER,oui
+2026-12-21,clemens-lippmann,Clemens Lippmann,SC Paderborn 07,Bundesliga,DNP,ROSTER,oui
+2026-12-21,andrija-maksimovic,Andrija Maksimović,RB Leipzig,Bundesliga,DNP,ROSTER,oui
+2026-12-21,max-finkgrafe,Max Finkgräfe,RB Leipzig,Bundesliga,DNP,ROSTER,
+2026-12-21,abdoul-kone,Abdoul Koné,RB Leipzig,Bundesliga,DNP,ROSTER,oui
+2026-12-21,robin-gosens,Robin Gosens,FC Schalke 04,Bundesliga,ROSTER,IMPACT,
+2026-12-21,janik-bachmann,Janik Bachmann,FC Schalke 04,Bundesliga,DNP,ROSTER,
+2026-12-21,adrian-tobias-gantenbein,Adrian Gantenbein,FC Schalke 04,Bundesliga,DNP,ROSTER,oui
+2026-12-21,moussa-sylla,Moussa Sylla,FC Schalke 04,Bundesliga,DNP,ROSTER,oui
+2026-12-21,angelo-stiller,Angelo Stiller,VfB Stuttgart,Bundesliga,DNP,IMPACT,oui
+2026-12-21,josha-mamadou-karaboue-vagnomann,Josha Vagnoman,VfB Stuttgart,Bundesliga,DNP,ROSTER,
+2026-12-21,ameen-al-dakhil,Amin Al-Dakhil,VfB Stuttgart,Bundesliga,DNP,ROSTER,oui
+2026-12-21,leo-sauer,Leo Sauer,VfB Stuttgart,Bundesliga,DNP,ROSTER,oui
+2026-12-21,tiago-barreiros-de-melo-tomas,Tiago Tomás,VfB Stuttgart,Bundesliga,DNP,ROSTER,oui
+2026-12-21,dan-axel-zagadou,Dan-Axel Zagadou,VfB Stuttgart,Bundesliga,DNP,ROSTER,
+2026-12-21,cedric-itten,Cédric Itten,SV Werder Bremen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,paul-bright-max-erevbenagie,Paul Erevbenagie,SV Werder Bremen,Bundesliga,DNP,ROSTER,oui
+2026-12-21,aitor-paredes-casamichana,Aitor Paredes,Athletic Club,LALIGA EA Sports,ROSTER,IMPACT,
+2026-12-21,benat-prados-diaz,Beñat Prados,Athletic Club,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jesus-areso-blanco,Areso,Athletic Club,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,cristian-gabriel-romero,Cristian Romero,Atlético de Madrid,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,rodrigo-mendoza-martinez-moya,Rodrigo Mendoza,Atlético de Madrid,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jules-kounde,Jules Koundé,FC Barcelona,LALIGA EA Sports,DNP,IMPACT,oui
+2026-12-21,alvaro-nunez-cobo,A.Nuñez,RC Celta,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,borja-iglesias-quintas,Borja Iglesias,RC Celta,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,ionu-andrei-radu,Ionuț Radu,RC Celta,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,marc-aguado-pallares,Marc Aguado,Elche CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,omar-el-hilali,Omar El Hilali,RCD Espanyol de Barcelona,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,javier-puado-diaz,Javi Puado,RCD Espanyol de Barcelona,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,clemens-riedel,Clemens Riedel,RCD Espanyol de Barcelona,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jofre-carreras-pages,Jofre Carreras,RCD Espanyol de Barcelona,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,vanja-drkusic,Vanja Drkušić,RCD Espanyol de Barcelona,LALIGA EA Sports,ROSTER,IMPACT,
+2026-12-21,saba-sazonov,Saba Sazonov,Getafe CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,abdelkabir-abqar,A. Abqar,Getafe CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,zaid-abner-romero,Zaid Romero,Getafe CF,LALIGA EA Sports,DNP,IMPACT,oui
+2026-12-21,enzo-bardeli,Enzo Bardeli,Levante UD,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,adrian-de-la-fuente,Dela,Levante UD,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,diego-murillo-dominguez,Diego Murillo,Málaga CF,LALIGA EA Sports,DNP,IMPACT,oui
+2026-12-21,juan-cruz-diaz-esposito,Juan Cruz,Málaga CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jens-lys-michel-cajuste,Jens Cajuste,Málaga CF,LALIGA EA Sports,DNP,ROSTER,
+2026-12-21,izan-merino-rodriguez,Izan Merino,Málaga CF,LALIGA EA Sports,DNP,ROSTER,
+2026-12-21,sergio-herrera-piron,S. HERRERA,CA Osasuna,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,aimar-oroz-huarte,Aimar,CA Osasuna,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,diego-rico-salguero,Rico,CA Osasuna,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jorge-herrando-oroz,HERRANDO,CA Osasuna,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,facundo-gonzalez-molino,Facundo González,Real Racing Club de Santander,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,asier-villalibre-molina,Asier Villalibre,Real Racing Club de Santander,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,pathe-ciss,Pathé Ciss,Rayo Vallecano,LALIGA EA Sports,ROSTER,IMPACT,
+2026-12-21,juan-camilo-hernandez-suarez,Cucho Hernández,Real Betis,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,alvaro-fidalgo-fernandez,Álvaro Fidalgo,Real Betis,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,diego-javier-llorente-rios,Diego Llorente,Real Betis,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,eduardo-camavinga,Eduardo Camavinga,Real Madrid,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,carlos-espi-escrihuela,Carlos Espí,Real Madrid,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,antonio-rudiger,Antonio Rüdiger,Real Madrid,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,mikel-oyarzabal-ugarte,Oyarzabal,Real Sociedad,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,arsen-zakharyan,Arsen Zakharyan,Real Sociedad,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,felix-alexandre-andrade-sanches-correia,Félix Correia,Sevilla FC,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,jon-guridi-aldalur,Guridi,Sevilla FC,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,enrique-jesus-salas-valiente,Kike Salas,Sevilla FC,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,gerard-fernandez-castellano,Peque Fernández,Sevilla FC,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,jose-manuel-arias-copete,Copete,Valencia CF,LALIGA EA Sports,DNP,ROSTER,
+2026-12-21,stole-dimitrievski,Stole Dimitrievski,Valencia CF,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,pape-gueye,Pape Gueye,Villarreal CF,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,ilias-akhomach-chakkour,Ilias Akhomach,Villarreal CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,logan-costa,Logan Costa,Villarreal CF,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,nicolas-pepe,Nicolas Pépé,Villarreal CF,LALIGA EA Sports,ROSTER,IMPACT,oui
+2026-12-21,luiz-lucio-reis-junior,Luíz Júnior,Villarreal CF,LALIGA EA Sports,DNP,IMPACT,oui
+2026-12-21,juan-marcos-foyth,Juan Foyth,Villarreal CF,LALIGA EA Sports,DNP,ROSTER,oui
+2026-12-21,alex-scott,Alex Scott,AFC Bournemouth,English League Players,DNP,ROSTER,oui
+2026-12-21,marcus-tavernier,Marcus Tavernier,AFC Bournemouth,English League Players,ROSTER,IMPACT,oui
+2026-12-21,max-robert-dowman,Max Dowman,Arsenal FC,English League Players,DNP,ROSTER,oui
+2026-12-21,william-saliba,William Saliba,Arsenal FC,English League Players,DNP,ROSTER,oui
+2026-12-21,brian-djomeni-madjo,Brian Madjo,Aston Villa FC,English League Players,DNP,ROSTER,oui
+2026-12-21,tyrone-mings,Tyrone Mings,Aston Villa FC,English League Players,DNP,ROSTER,oui
+2026-12-21,dango-aboubacar-faissal-ouattara,Dango Ouattara,Brentford FC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,pascal-struijk,Pascal Struijk,Brighton & Hove Albion FC,English League Players,DNP,ROSTER,oui
+2026-12-21,emanuel-emegha,Emanuel Emegha,Chelsea FC,English League Players,DNP,ROSTER,
+2026-12-21,joshua-kofi-acheampong,Joshua Acheampong,Chelsea FC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,pedro-lomba-neto,Pedro Neto,Chelsea FC,English League Players,ROSTER,IMPACT,
+2026-12-21,jack-rudoni,Jack Rudoni,Coventry City FC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,will-hughes,Will Hughes,Crystal Palace FC,English League Players,DNP,ROSTER,oui
+2026-12-21,takehiro-tomiyasu,Takehiro Tomiyasu,Crystal Palace FC,English League Players,DNP,ROSTER,oui
+2026-12-21,ben-chilwell,Ben Chilwell,Crystal Palace FC,English League Players,DNP,ROSTER,oui
+2026-12-21,jack-grealish,Jack Grealish,Everton FC,English League Players,DNP,ROSTER,oui
+2026-12-21,ainsley-maitland-niles,Ainsley Maitland-Niles,Everton FC,English League Players,DNP,ROSTER,oui
+2026-12-21,tom-cairney,Tom Cairney,Fulham FC,English League Players,DNP,ROSTER,oui
+2026-12-21,jorge-cuenca-barreno,Jorge Cuenca,Fulham FC,English League Players,DNP,ROSTER,oui
+2026-12-21,kevin-santos-lopes-de-macedo,Kevin,Fulham FC,English League Players,DNP,ROSTER,oui
+2026-12-21,jens-hjerto-dahl,Jens Hjertø-Dahl,Hull City AFC,English League Players,DNP,ROSTER,
+2026-12-21,oliver-mcburnie,Oliver McBurnie,Hull City AFC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,ilyas-ansah,Ilyas Ansah,Hull City AFC,English League Players,DNP,ROSTER,oui
+2026-12-21,konstantinos-tzolakis,Konstantinos Tzolakis,Hull City AFC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,azor-matusiwa,Azor Matusiwa,Ipswich Town FC,English League Players,DNP,ROSTER,oui
+2026-12-21,jacob-greaves,Jacob Greaves,Ipswich Town FC,English League Players,DNP,ROSTER,oui
+2026-12-21,jeremie-frimpong,Jeremie Frimpong,Liverpool FC,English League Players,DNP,ROSTER,
+2026-12-21,milos-kerkez,Milos Kerkez,Liverpool FC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,antoine-semenyo,Antoine Semenyo,Manchester City FC,English League Players,DNP,ROSTER,oui
+2026-12-21,luke-shaw,Luke Shaw,Manchester United FC,English League Players,DNP,ROSTER,oui
+2026-12-21,sven-botman,Sven Botman,Newcastle United FC,English League Players,DNP,ROSTER,oui
+2026-12-21,valentino-livramento,Tino Livramento,Newcastle United FC,English League Players,DNP,ROSTER,oui
+2026-12-21,malick-thiaw-2001-08-08,Malick Thiaw,Newcastle United FC,English League Players,ROSTER,IMPACT,oui
+2026-12-21,ousmane-diomande,Ousmane Diomande,Nottingham Forest FC,English League Players,DNP,ROSTER,oui
+2026-12-21,callum-hudson-odoi,Callum Hudson-Odoi,Nottingham Forest FC,English League Players,DNP,ROSTER,oui
+2026-12-21,oluwatosin-adarabioyo,Tosin Adarabioyo,Tottenham Hotspur FC,English League Players,DNP,ROSTER,oui
+2026-12-21,marcos-senesi,Marcos Senesi,Tottenham Hotspur FC,English League Players,DNP,ROSTER,
+2026-12-21,lucas-bergvall,Lucas Bergvall,Tottenham Hotspur FC,English League Players,DNP,ROSTER,oui
+2026-12-21,usman-mamadou-simbakoli,Usman Simbakoli,Angers SCO,Ligue 1,ROSTER,DNP,oui
+2026-12-21,lamine-sy,Lamine Sy,AJ Auxerre,Ligue 1,ROSTER,DNP,oui
+2026-12-21,kamory-doumbia,Kamory Doumbia,Stade Brestois 29,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,ludovic-ajorque,Ludovic Ajorque,Stade Brestois 29,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,enzo-koffi-vinette,Enzo Koffi Vinette,Le Havre AC,Ligue 1,ROSTER,DNP,
+2026-12-21,gauthier-gallon,Gauthier Gallon,Le Havre AC,Ligue 1,ROSTER,DNP,oui
+2026-12-21,djibril-sidibe,Djibril Sidibé,Le Mans FC,Ligue 1,ROSTER,DNP,oui
+2026-12-21,bilal-brahimi,Billal Brahimi,Le Mans FC,Ligue 1,ROSTER,DNP,oui
+2026-12-21,thorgan-hazard,Thorgan Hazard,RC Lens,Ligue 1,ROSTER,DNP,oui
+2026-12-21,gaetan-perrin,Gaëtan Perrin,LOSC Lille,Ligue 1,ROSTER,DNP,oui
+2026-12-21,osame-sahraoui,Osame Sahraoui,LOSC Lille,Ligue 1,ROSTER,DNP,
+2026-12-21,nianzou-tanguy-kouassi,Tanguy Nianzou,LOSC Lille,Ligue 1,ROSTER,DNP,oui
+2026-12-21,noah-mbamba,Noah Mbamba,FC Lorient,Ligue 1,ROSTER,DNP,oui
+2026-12-21,nathaniel-adjei,Nathaniel Adjei,FC Lorient,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,eric-dier,Eric Dier,AS Monaco,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,aleksandr-golovin,Aleksandr Golovin,AS Monaco,Ligue 1,ROSTER,DNP,oui
+2026-12-21,sofiane-diop,Sofiane Diop,OGC Nice,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,hamza-koutoune,Hamza Koutoune,OGC Nice,Ligue 1,ROSTER,DNP,oui
+2026-12-21,mads-bidstrup,Mads Bidstrup,Olympique Lyonnais,Ligue 1,ROSTER,DNP,
+2026-12-21,julien-duranville,Julien Duranville,Olympique Lyonnais,Ligue 1,ROSTER,DNP,oui
+2026-12-21,emerson-palmieri-dos-santos,Emerson,Olympique de Marseille,Ligue 1,ROSTER,DNP,
+2026-12-21,himad-abdelli,Himad Abdelli,Olympique de Marseille,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,timothy-weah,Timothy Weah,Olympique de Marseille,Ligue 1,IMPACT,ROSTER,
+2026-12-21,geoffrey-kondogbia,Geoffrey Kondogbia,Olympique de Marseille,Ligue 1,ROSTER,DNP,
+2026-12-21,lucas-digne,Lucas Digne,Paris Saint-Germain,Ligue 1,ROSTER,DNP,oui
+2026-12-21,ilan-kebbal,Ilan Kebbal,Paris FC,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,pierre-lees-melou,Pierre Lees-Melou,Paris FC,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,obed-nkambadio,Obed Nkambadio,Paris FC,Ligue 1,ROSTER,DNP,
+2026-12-21,mahamadou-aboubakar-nagida,Aboubakar Nagida,Stade Rennais F.C.,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,ludovic-blas,Ludovic Blas,Stade Rennais F.C.,Ligue 1,ROSTER,DNP,
+2026-12-21,moussa-al-tamari,Mousa Tamari,Stade Rennais F.C.,Ligue 1,ROSTER,DNP,
+2026-12-21,abdelhamid-ait-boudlal,Abdelhamid Aït Boudlal,Stade Rennais F.C.,Ligue 1,IMPACT,DNP,oui
+2026-12-21,charlie-cresswell,Charlie Cresswell,Stade Rennais F.C.,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,mahdi-camara,Mahdi Camara,Stade Rennais F.C.,Ligue 1,ROSTER,DNP,oui
+2026-12-21,anthony-rouault,Anthony Rouault,Stade Rennais F.C.,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,nicolas-lemaitre,Nicolas Lemaître,Stade Rennais F.C.,Ligue 1,ROSTER,DNP,
+2026-12-21,jeyland-yahir-mitchell-baltodano,Jeyland Mitchell,RC Strasbourg Alsace,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,dario-cassia-luis-essugo,Dario Essugo,RC Strasbourg Alsace,Ligue 1,ROSTER,DNP,oui
+2026-12-21,filip-jorgensen,Filip Jörgensen,RC Strasbourg Alsace,Ligue 1,IMPACT,ROSTER,oui
+2026-12-21,yaya-dieme,Yaya Diémé,RC Strasbourg Alsace,Ligue 1,ROSTER,DNP,oui
+2026-12-21,genesis-antwi,Genesis Antwi,RC Strasbourg Alsace,Ligue 1,ROSTER,DNP,
+2026-12-21,julian-ariel-vignolo,Julián Vignolo,Toulouse FC,Ligue 1,ROSTER,DNP,oui
+2026-12-21,niklas-schmidt,Niklas Schmidt,Toulouse FC,Ligue 1,ROSTER,DNP,oui
+2026-12-21,yvann-titi,Yvann Titi,ESTAC Troyes,Ligue 1,ROSTER,DNP,oui
+2026-12-21,paolo-gozzi-iweru,Paolo Gozzi,ESTAC Troyes,Ligue 1,ROSTER,DNP,oui
+2026-12-21,arijon-ibrahimovic,Arijon Ibrahimović,FC Augsburg,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,hennes-behrens,Hennes Behrens,FC Augsburg,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,jeffrey-gouweleeuw,Jeffrey Gouweleeuw,FC Augsburg,Bundesliga,ROSTER,DNP,oui
+2026-12-21,calvin-marc-brackelmann,Calvin Brackelmann,FC Augsburg,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,lucas-vazquez-iglesias,Lucas Vázquez,Bayer 04 Leverkusen,Bundesliga,ROSTER,DNP,oui
+2026-12-21,robert-andrich,Robert Andrich,Bayer 04 Leverkusen,Bundesliga,ROSTER,DNP,oui
+2026-12-21,ismael-saibari-ben-el-basra,Ismael Saibari,FC Bayern München,Bundesliga,ROSTER,DNP,oui
+2026-12-21,konrad-laimer,Konrad Laimer,FC Bayern München,Bundesliga,ROSTER,DNP,oui
+2026-12-21,manuel-neuer,Manuel Neuer,FC Bayern München,Bundesliga,ROSTER,DNP,oui
+2026-12-21,daniel-svensson-2002-02-12,Daniel Svensson,Borussia Dortmund,Bundesliga,ROSTER,DNP,oui
+2026-12-21,konstantinos-karetsas,Konstantinos Karetsas,Borussia Dortmund,Bundesliga,ROSTER,DNP,
+2026-12-21,samuele-inacio-pia,Samuele Inácio,Borussia Dortmund,Bundesliga,ROSTER,DNP,oui
+2026-12-21,david-herold,David Herold,Borussia Mönchengladbach,Bundesliga,ROSTER,DNP,oui
+2026-12-21,robin-hack,Robin Hack,Borussia Mönchengladbach,Bundesliga,ROSTER,DNP,oui
+2026-12-21,moritz-nicolas,Moritz Nicolas,Borussia Mönchengladbach,Bundesliga,ROSTER,DNP,oui
+2026-12-21,daniel-batz,Daniel Batz,Borussia Mönchengladbach,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,daiki-hashioka,Daiki Hashioka,Borussia Mönchengladbach,Bundesliga,ROSTER,DNP,
+2026-12-21,lukas-ullrich,Lukas Ullrich,Borussia Mönchengladbach,Bundesliga,ROSTER,DNP,oui
+2026-12-21,oscar-winther-hojlund,Oscar Højlund,Eintracht Frankfurt,Bundesliga,ROSTER,DNP,
+2026-12-21,ayoube-amaimouni-echghouyab,Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,Bundesliga,ROSTER,DNP,
+2026-12-21,nnamdi-collins,Nnamdi Collins,Eintracht Frankfurt,Bundesliga,ROSTER,DNP,oui
+2026-12-21,keita-kosugi,Keita Kosugi,Eintracht Frankfurt,Bundesliga,ROSTER,DNP,
+2026-12-21,florian-le-joncour,Florian Le Joncour,SV 07 Elversberg,Bundesliga,ROSTER,DNP,
+2026-12-21,look-saa-nicholas-k-mickelson,Nicholas Mickelson,SV 07 Elversberg,Bundesliga,ROSTER,DNP,oui
+2026-12-21,patrick-osterhage,Patrick Osterhage,Sport-Club Freiburg,Bundesliga,ROSTER,DNP,oui
+2026-12-21,derry-lionel-scherhant,Derry Scherhant,Sport-Club Freiburg,Bundesliga,ROSTER,DNP,oui
+2026-12-21,miro-muheim,Miro Muheim,Hamburger SV,Bundesliga,ROSTER,DNP,oui
+2026-12-21,bilal-nadir,Bilal Nadir,Hamburger SV,Bundesliga,ROSTER,DNP,
+2026-12-21,kofi-jeremy-amoako,Kofi Amoako,Hamburger SV,Bundesliga,ROSTER,DNP,oui
+2026-12-21,shafiq-bello-nandja,Shafiq Nandja,Hamburger SV,Bundesliga,ROSTER,DNP,oui
+2026-12-21,yussuf-yurary-poulsen,Yussuf Poulsen,Hamburger SV,Bundesliga,ROSTER,DNP,
+2026-12-21,max-moerstedt,Max Moerstedt,TSG Hoffenheim,Bundesliga,ROSTER,DNP,oui
+2026-12-21,alessio-castro-montes,Alessio Castro-Montes,1. FC Köln,Bundesliga,ROSTER,DNP,oui
+2026-12-21,kaishu-sano,Kaishu Sano,1. FSV Mainz 05,Bundesliga,IMPACT,ROSTER,
+2026-12-21,alexander-schwolow,Alexander Schwolow,1. FSV Mainz 05,Bundesliga,ROSTER,DNP,oui
+2026-12-21,lennard-maloney,Lennard Maloney,1. FSV Mainz 05,Bundesliga,ROSTER,DNP,oui
+2026-12-21,sheraldo-becker,Sheraldo Becker,1. FSV Mainz 05,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,sven-michel,Sven Michel,SC Paderborn 07,Bundesliga,ROSTER,DNP,oui
+2026-12-21,raphael-obermair,Raphael Obermair,SC Paderborn 07,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,neil-el-aynaoi,Neil El Aynaoui,RB Leipzig,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,timo-becker,Timo Becker,FC Schalke 04,Bundesliga,IMPACT,ROSTER,
+2026-12-21,ramon-hendriks,Ramon Hendriks,VfB Stuttgart,Bundesliga,IMPACT,ROSTER,oui
+2026-12-21,yanik-noah-spalt,Yanik Spalt,VfB Stuttgart,Bundesliga,ROSTER,DNP,
+2026-12-21,julian-chabot,Jeff Chabot,VfB Stuttgart,Bundesliga,IMPACT,DNP,
+2026-12-21,felix-uduokhai,Felix Uduokhai,1. FC Union Berlin,Bundesliga,ROSTER,DNP,oui
+2026-12-21,rani-khedira,Rani Khedira,1. FC Union Berlin,Bundesliga,ROSTER,DNP,oui
+2026-12-21,alexander-schlager,Alexander Schlager,SV Werder Bremen,Bundesliga,ROSTER,DNP,
+2026-12-21,yeray-alvarez-lopez,Yeray,Athletic Club,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,daniel-vivian-moreno,Dani Vivian,Athletic Club,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,ademola-lookman,Ademola Lookman,Atlético de Madrid,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,david-hancko,Dávid Hancko,Atlético de Madrid,LALIGA EA Sports,IMPACT,ROSTER,
+2026-12-21,alexander-sorloth,Sorloth,Atlético de Madrid,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,dominik-livakovic,Dominik Livaković,FC Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,frenkie-de-jong,Frenkie de Jong,FC Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,andreas-christensen,Andreas Christensen,FC Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,sebastian-enzo-caceres-ramos-1999-08-18,Sebastián Cáceres,RC Celta,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,javier-rodriguez-galiano,Javi Rodríguez,RC Celta,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,hugo-novoa-ramos,Hugo Novoa,D. Alavés,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,carlos-nahuel-benavidez-protesoni,C. Benavìdez,D. Alavés,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,ville-koski,Ville Koski,D. Alavés,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,antonio-sivera-salva,Sivera,D. Alavés,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,jonathan-asp-jensen,Jonathan Jensen,Real Club Deportivo de La Coruña,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,ruben-sanchez-saez,Rubén Sánchez,Elche CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,facundo-valentin-buonanotte,Facundo Buonanotte,Elche CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,alex-calatrava-torrado,Cala,RCD Espanyol de Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,urko-gonzalez-de-zarate-quiros,Urko González De Zarate,RCD Espanyol de Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,unai-nunez-gestoso,Unai Núñez,RCD Espanyol de Barcelona,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,orel-mangala,Orel Mangala,Getafe CF,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,djene-dakonam-ortega,Djené Dakonam,Getafe CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,jean-yves-valou,Jean Valou,Getafe CF,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,francisco-femenia-far,Kiko Femenía,Getafe CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,manuel-sanchez-de-la-pena,Manu Sánchez,Levante UD,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,jeremy-toljan,Jeremy Toljan,Levante UD,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,ifeanyi-ndukwe,Ifeanyi Ndukwe,Levante UD,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,alex-pastor-carayol,Álex Pastor,Málaga CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,einar-galilea-azaceta,Einar Galilea,Málaga CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,fernando-calero-villa,Fernando Calero,Málaga CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,adam-aznou-ben-cheikh,Adam Aznou,Málaga CF,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,rafael-garrido-hierro,Rafita,Málaga CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,carlos-dotor-gonzalez,Carlos Dotor,Málaga CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,aitor-fernandez-abarisketa,AITOR FDEZ.,CA Osasuna,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,abel-bretones-cruz,Abel Bretones,CA Osasuna,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,pablo-ramon-parra,Pablo Ramón,Real Racing Club de Santander,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,giorgi-guliashvili,Giorgi Guliashvili,Real Racing Club de Santander,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,maguette-gueye,Maguette Gueye,Real Racing Club de Santander,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,alvaro-mantilla-perez,Álvaro Mantilla,Real Racing Club de Santander,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,andres-martin-garcia,Andrés Martín,Real Racing Club de Santander,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,inigo-sainz-maza-serna,Íñigo Sainz-Maza,Real Racing Club de Santander,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,ivan-balliu-campeny,Iván Balliu,Rayo Vallecano,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,sergio-camello-perez,Sergio Camello,Rayo Vallecano,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,pablo-fornals-malla,Pablo Fornals,Real Betis,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,natan-bernardo-de-souza,Natan,Real Betis,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,eder-gabriel-militao,Éder Militão,Real Madrid,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,alejandro-remiro-gargallo,Álex Remiro,Real Sociedad,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,ander-barrenetxea-muguruza,Barrenetxea,Real Sociedad,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,carlos-soler-barragan,Carlos Soler,Real Sociedad,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,jon-martin-vicente,Jon Martín,Real Sociedad,LALIGA EA Sports,IMPACT,ROSTER,oui
+2026-12-21,alfonso-gonzalez-martinez,Alfon González,Sevilla FC,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,jose-angel-carmona-navarro,José Ángel Carmona,Sevilla FC,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,manuel-bueno-sebastian,Manu Bueno,Sevilla FC,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,julio-diaz-del-romo,Julio Díaz,Sevilla FC,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,harvey-elliot,Harvey Elliott,Valencia CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,mouctar-diakhaby,Mouctar Diakhaby,Valencia CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,jesus-vazquez-alcalde,Jesús Vázquez,Valencia CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,justin-de-haas,Justin de Haas,Valencia CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,nathan-saliba,Nathan Saliba,Villarreal CF,LALIGA EA Sports,ROSTER,DNP,oui
+2026-12-21,renato-de-palma-veiga,Renato Veiga,Villarreal CF,LALIGA EA Sports,ROSTER,DNP,
+2026-12-21,bafode-diakite,Bafodé Diakité,AFC Bournemouth,English League Players,ROSTER,DNP,oui
+2026-12-21,bruno-guimaraes-rodriguez-moura,Bruno Guimarães,Arsenal FC,English League Players,IMPACT,ROSTER,
+2026-12-21,martin-zubimendi-ibanez,Zubimendi,Arsenal FC,English League Players,ROSTER,DNP,oui
+2026-12-21,kevin-oghenetega-tamaraebi-bakumo-abraham,Tammy Abraham,Aston Villa FC,English League Players,ROSTER,DNP,oui
+2026-12-21,aaron-hickey,Aaron Hickey,Brentford FC,English League Players,ROSTER,DNP,oui
+2026-12-21,hakon-rafn-valdimarsson,Hákon Valdimarsson,Brentford FC,English League Players,IMPACT,DNP,oui
+2026-12-21,vitaly-janelt,Vitaly Janelt,Brentford FC,English League Players,IMPACT,ROSTER,
+2026-12-21,nathan-michael-collins,Nathan Collins,Brentford FC,English League Players,ROSTER,DNP,oui
+2026-12-21,callum-wilson,Callum Wilson,Brentford FC,English League Players,ROSTER,DNP,oui
+2026-12-21,lewis-dunk,Lewis Dunk,Brighton & Hove Albion FC,English League Players,IMPACT,DNP,oui
+2026-12-21,matthew-o-riley,Matt O’Riley,Brighton & Hove Albion FC,English League Players,ROSTER,DNP,oui
+2026-12-21,malick-junior-yalcouye,Malick Yalcouyé,Brighton & Hove Albion FC,English League Players,ROSTER,DNP,oui
+2026-12-21,romeo-lavia,Roméo Lavia,Chelsea FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,maxence-lacroix,Maxence Lacroix,Chelsea FC,English League Players,ROSTER,DNP,oui
+2026-12-21,geovany-tcherno-quenda,Geovany Quenda,Chelsea FC,English League Players,ROSTER,DNP,oui
+2026-12-21,jorrel-hato,Jorrel Hato,Chelsea FC,English League Players,ROSTER,DNP,oui
+2026-12-21,mike-penders,Mike Penders,Chelsea FC,English League Players,ROSTER,DNP,
+2026-12-21,wesley-fofana,Wesley Fofana,Chelsea FC,English League Players,ROSTER,DNP,
+2026-12-21,valentin-barco,Valentín Barco,Chelsea FC,English League Players,ROSTER,DNP,oui
+2026-12-21,loum-tchaouna,Loum Tchaouna,Coventry City FC,English League Players,ROSTER,DNP,oui
+2026-12-21,bobby-thomas,Bobby Thomas,Coventry City FC,English League Players,IMPACT,ROSTER,
+2026-12-21,victor-torp-overgaard,Victor Torp,Coventry City FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,taiwo-michael-awoniyi,Taiwo Awoniyi,Coventry City FC,English League Players,ROSTER,DNP,oui
+2026-12-21,stephen-mfuni,Stephen-Nevin Mfuni,Coventry City FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,tyrick-mitchell,Tyrick Mitchell,Crystal Palace FC,English League Players,ROSTER,DNP,oui
+2026-12-21,jarrad-branthwaite,Jarrad Branthwaite,Everton FC,English League Players,IMPACT,ROSTER,
+2026-12-21,vitalii-mykolenko,Vitalii Mykolenko,Everton FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,oscar-bobb,Oscar Bobb,Fulham FC,English League Players,ROSTER,DNP,oui
+2026-12-21,alex-iwobi,Alex Iwobi,Fulham FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,shea-charles,Shea Charles,Fulham FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,robinio-vaz,Robinio Vaz,Hull City AFC,English League Players,ROSTER,DNP,oui
+2026-12-21,hidemasa-morita,Hidemasa Morita,Hull City AFC,English League Players,ROSTER,DNP,oui
+2026-12-21,joe-gelhardt,Joe Gelhardt,Hull City AFC,English League Players,ROSTER,DNP,oui
+2026-12-21,tim-iroegbunam,Timothy Iroegbunam,Hull City AFC,English League Players,ROSTER,DNP,oui
+2026-12-21,dara-o-shea,Dara O'Shea,Ipswich Town FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,chuba-akpom,Chuba Akpom,Ipswich Town FC,English League Players,ROSTER,DNP,oui
+2026-12-21,jaka-bijol,Jaka Bijol,Leeds United FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,james-justin,James Justin,Leeds United FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,alexis-mac-allister,Alexis Mac Allister,Liverpool FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,ronald-federico-araujo-da-silva,Ronald Araújo,Liverpool FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,konstantinos-tsimikas,Kostas Tsimikas,Liverpool FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,giorgi-mamardashvili,Giorgi Mamardashvili,Liverpool FC,English League Players,IMPACT,DNP,oui
+2026-12-21,allan-andrade-elias,Allan,Manchester City FC,English League Players,ROSTER,DNP,oui
+2026-12-21,lisandro-martinez,Lisandro Martínez,Manchester United FC,English League Players,ROSTER,DNP,oui
+2026-12-21,carlos-balepa-noom-quomah,Carlos Baleba,Manchester United FC,English League Players,ROSTER,DNP,oui
+2026-12-21,kobbie-mainoo,Kobbie Mainoo,Manchester United FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,karl-darlow,Karl Darlow,Manchester United FC,English League Players,ROSTER,DNP,oui
+2026-12-21,youri-tielemans,Youri Tielemans,Manchester United FC,English League Players,IMPACT,ROSTER,
+2026-12-21,fabian-lukas-schar,Fabian Schar,Newcastle United FC,English League Players,ROSTER,DNP,oui
+2026-12-21,lewis-hall-2004-09-08,Lewis Hall,Newcastle United FC,English League Players,IMPACT,ROSTER,
+2026-12-21,sean-steur,Sean Steur,Newcastle United FC,English League Players,ROSTER,DNP,oui
+2026-12-21,temitayo-olufisayo-olaoluwa-aina,Ola Aina,Nottingham Forest FC,English League Players,ROSTER,DNP,oui
+2026-12-21,nikola-milenkovic,Nikola Milenković,Nottingham Forest FC,English League Players,ROSTER,DNP,
+2026-12-21,james-mcatee,James McAtee,Nottingham Forest FC,English League Players,ROSTER,DNP,oui
+2026-12-21,dan-ndoye,Dan Ndoye,Nottingham Forest FC,English League Players,IMPACT,ROSTER,
+2026-12-21,murillo-santiago-costa-dos-santos,Murillo,Nottingham Forest FC,English League Players,IMPACT,ROSTER,oui
+2026-12-21,granit-xhaka,Granit Xhaka,Sunderland AFC,English League Players,ROSTER,DNP,
+2026-12-21,enzo-le-fee,Enzo Le Fée,Sunderland AFC,English League Players,IMPACT,DNP,oui
+2026-12-21,omar-federico-alderete-fernandez,Omar Alderete,Sunderland AFC,English League Players,ROSTER,DNP,oui
+2026-12-21,ben-davies-1993-04-24,Ben Davies,Tottenham Hotspur FC,English League Players,ROSTER,DNP,oui
