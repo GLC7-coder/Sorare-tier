@@ -38,7 +38,9 @@ TIERS = {
     "GOAT": ("Icon", 5.0),
 }
 HISTORY_HEADER = ["date", "slug", "joueur", "club", "championnat", "ancien_tier", "nouveau_tier", "possede"]
-MAX_ROWS_IN_REPORT = 150  # une issue GitHub est limitée à ~65 000 caractères
+MAX_REPORT_CHARS = 60000  # une issue GitHub est limitée à 65 536 caractères
+# Nombre maximum de lignes par tableau (mes joueurs, autres joueurs), réduit si le rapport est trop long
+ROW_CAPS = [(150, 150), (150, 60), (150, 20), (100, 0), (60, 0), (30, 0), (10, 0)]
 
 
 def label(t):
@@ -167,14 +169,20 @@ def link(slug, p):
     return f"[{p['name']}](https://sorare.com/football/players/{slug})"
 
 
-def change_table(rows, owned):
+def history_link():
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    return f"[l'historique complet](https://github.com/{repo}/blob/main/data/history.csv)" if repo else "`data/history.csv`"
+
+
+def change_table(rows, cap):
     rows = sorted(rows, key=lambda r: (-rank(r[2]["tier"]), r[2]["league"], r[2]["name"]))
+    if cap == 0:
+        return [f"{len(rows)} changement(s) : voir {history_link()} ou le tableau de bord.", ""]
     out = ["| Joueur | Club | Championnat | Avant | Après |", "|---|---|---|---|---|"]
-    for slug, old, p in rows[:MAX_ROWS_IN_REPORT]:
-        mark = " ✅" if slug in owned else ""
-        out.append(f"| {link(slug, p)}{mark} | {p['club']} | {p['league']} | {label(old)} | **{label(p['tier'])}** |")
-    if len(rows) > MAX_ROWS_IN_REPORT:
-        out.append(f"\n… et {len(rows) - MAX_ROWS_IN_REPORT} autres (voir `data/history.csv` ou le tableau de bord).")
+    for slug, old, p in rows[:cap]:
+        out.append(f"| {link(slug, p)} | {p['club']} | {p['league']} | {label(old)} | **{label(p['tier'])}** |")
+    if len(rows) > cap:
+        out.append(f"\n… et {len(rows) - cap} autres : voir {history_link()} ou le tableau de bord.")
     return out + [""]
 
 
@@ -194,7 +202,9 @@ def build_report(today, current, previous, owned, first_run, ups, downs):
         if owned:
             mine = sorted((s for s in owned if s in current), key=lambda s: (-rank(current[s]["tier"]), current[s]["name"]))
             L += [f"## Mes joueurs ({len(mine)})", "", "| Joueur | Club | Tier |", "|---|---|---|"]
-            L += [f"| {link(s, current[s])} | {current[s]['club']} | {label(current[s]['tier'])} |" for s in mine]
+            L += [f"| {link(s, current[s])} | {current[s]['club']} | {label(current[s]['tier'])} |" for s in mine[:250]]
+            if len(mine) > 250:
+                L += ["", f"… et {len(mine) - 250} autres : voir le tableau de bord."]
             outside = [s for s in owned if s not in current]
             if outside:
                 L += ["", f"{len(outside)} joueur(s) de ta galerie hors des championnats suivis."]
@@ -202,24 +212,32 @@ def build_report(today, current, previous, owned, first_run, ups, downs):
 
     my_ups = [r for r in ups if r[0] in owned]
     my_downs = [r for r in downs if r[0] in owned]
+    other_ups = [r for r in ups if r[0] not in owned]
+    other_downs = [r for r in downs if r[0] not in owned]
     L += [f"**Mes joueurs** : {len(my_ups)} montée(s), {len(my_downs)} descente(s) · "
           f"**Tous** : {len(ups)} montée(s), {len(downs)} descente(s) sur {len(current)} joueurs suivis.", ""]
-    if owned:
-        L += ["## 🎯 Mes joueurs", ""]
-        if my_ups:
-            L += ["### ⬆️ Montées", ""] + change_table(my_ups, owned)
-        if my_downs:
-            L += ["### ⬇️ Descentes", ""] + change_table(my_downs, owned)
-        if not (my_ups or my_downs):
-            L += ["Aucun changement pour tes joueurs aujourd'hui.", ""]
-    L += ["## 🌍 Tous les joueurs", "", "✅ = joueur que tu possèdes", ""]
-    if ups:
-        L += ["### ⬆️ Montées", ""] + change_table(ups, owned)
-    if downs:
-        L += ["### ⬇️ Descentes", ""] + change_table(downs, owned)
-    if not (ups or downs):
-        L += ["Aucun changement aujourd'hui.", ""]
-    return "\n".join(L) + "\n"
+    head = L
+    for my_cap, other_cap in ROW_CAPS:
+        L = list(head)
+        if owned:
+            L += ["## 🎯 Mes joueurs", ""]
+            if my_ups:
+                L += [f"### ⬆️ Montées ({len(my_ups)})", ""] + change_table(my_ups, my_cap)
+            if my_downs:
+                L += [f"### ⬇️ Descentes ({len(my_downs)})", ""] + change_table(my_downs, my_cap)
+            if not (my_ups or my_downs):
+                L += ["Aucun changement pour tes joueurs aujourd'hui.", ""]
+        L += ["## 🌍 Autres joueurs" if owned else "## 🌍 Tous les joueurs", ""]
+        if other_ups:
+            L += [f"### ⬆️ Montées ({len(other_ups)})", ""] + change_table(other_ups, other_cap)
+        if other_downs:
+            L += [f"### ⬇️ Descentes ({len(other_downs)})", ""] + change_table(other_downs, other_cap)
+        if not (other_ups or other_downs):
+            L += ["Aucun changement aujourd'hui.", ""]
+        report = "\n".join(L) + "\n"
+        if len(report) <= MAX_REPORT_CHARS:
+            return report
+    return report[:MAX_REPORT_CHARS] + "\n\n… (rapport tronqué)\n"
 
 
 # --------------------------------------------------------------------- dashboard
