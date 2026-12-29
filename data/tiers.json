@@ -7663,14 +7663,6 @@
   "since": "2026-11-02",
   "tier": null
  },
- "jacen-russell-rowe": {
-  "club": "Toulouse FC",
-  "league": "Ligue 1",
-  "name": "Jacen Russell-Rowe",
-  "pos": "Forward",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
- },
  "jack-andrew-davidson-fletcher": {
   "club": "Manchester United FC",
   "league": "English League Players",
@@ -18566,6 +18558,14 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "will-wright-gb-eng": {
+  "club": "Liverpool FC",
+  "league": "English League Players",
+  "name": "William Wright",
+  "pos": "Forward",
+  "since": "2026-12-29",
+  "tier": null
  },
  "willi-orban": {
   "club": "RB Leipzig",
