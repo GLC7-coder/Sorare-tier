@@ -28,8 +28,8 @@
   "league": "LALIGA EA Sports",
   "name": "Aaron Mayol",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": null
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "aaron-ochoa-moloney": {
   "club": "Málaga CF",
@@ -164,8 +164,8 @@
   "league": "English League Players",
   "name": "Abdukodir Khusanov",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "IMPACT"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "abel-bretones-cruz": {
   "club": "CA Osasuna",
@@ -2404,8 +2404,8 @@
   "league": "English League Players",
   "name": "Bazoumana Touré",
   "pos": "Forward",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "ben-chilwell": {
   "club": "Crystal Palace FC",
@@ -2437,6 +2437,14 @@
   "name": "Ben Hawighorst",
   "pos": "Defender",
   "since": "2026-11-02",
+  "tier": null
+ },
+ "ben-robinson": {
+  "club": "Hull City AFC",
+  "league": "English League Players",
+  "name": "Ben Robinson",
+  "pos": "Defender",
+  "since": "2026-12-30",
   "tier": null
  },
  "ben-white": {
@@ -2596,8 +2604,8 @@
   "league": "English League Players",
   "name": "Bernd Leno",
   "pos": "Goalkeeper",
-  "since": "2026-12-23",
-  "tier": "IMPACT"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "bil-dornol-nsongo-tonfack": {
   "club": "Real Club Deportivo de La Coruña",
@@ -2788,8 +2796,8 @@
   "league": "English League Players",
   "name": "Brenden Aaronson",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "brennan-johnson": {
   "club": "Everton FC",
@@ -2812,8 +2820,8 @@
   "league": "English League Players",
   "name": "Brian Madjo",
   "pos": "Forward",
-  "since": "2026-12-23",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "brian-farinas-perez": {
   "club": "FC Barcelona",
@@ -3068,8 +3076,8 @@
   "league": "English League Players",
   "name": "Carlos Alcaraz",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "carlos-balepa-noom-quomah": {
   "club": "Manchester United FC",
@@ -3572,8 +3580,8 @@
   "league": "English League Players",
   "name": "Conor Gallagher",
   "pos": "Midfielder",
-  "since": "2026-12-23",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "conrad-harder": {
   "club": "RC Strasbourg Alsace",
@@ -4164,8 +4172,8 @@
   "league": "English League Players",
   "name": "Dayann Méthalie",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "dayotchanculle-upamecano": {
   "club": "FC Bayern München",
@@ -4852,8 +4860,8 @@
   "league": "English League Players",
   "name": "Ellery Balcombe",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "elliot-karl-stroud": {
   "club": "Hull City AFC",
@@ -5356,8 +5364,8 @@
   "league": "English League Players",
   "name": "Fabian Schar",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "fabian-rieder": {
   "club": "FC Augsburg",
@@ -5892,8 +5900,8 @@
   "league": "English League Players",
   "name": "Evanilson",
   "pos": "Forward",
-  "since": "2026-12-22",
-  "tier": "IMPACT"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "francisco-femenia-far": {
   "club": "Getafe CF",
@@ -6868,8 +6876,8 @@
   "league": "English League Players",
   "name": "Honest Ahanor",
   "pos": "Defender",
-  "since": "2026-11-07",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "hugo-alvarez-antunez": {
   "club": "RC Celta",
@@ -7332,8 +7340,8 @@
   "league": "English League Players",
   "name": "Iliman Ndiaye",
   "pos": "Forward",
-  "since": "2026-11-11",
-  "tier": "IMPACT"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "illan-meslier": {
   "club": "Arsenal FC",
@@ -7663,6 +7671,14 @@
   "since": "2026-11-02",
   "tier": null
  },
+ "jacen-russell-rowe": {
+  "club": "Toulouse FC",
+  "league": "Ligue 1",
+  "name": "Jacen Russell-Rowe",
+  "pos": "Forward",
+  "since": "2026-12-30",
+  "tier": "ROSTER"
+ },
  "jack-andrew-davidson-fletcher": {
   "club": "Manchester United FC",
   "league": "English League Players",
@@ -7756,8 +7772,8 @@
   "league": "English League Players",
   "name": "Jacob Murphy",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "IMPACT"
  },
  "jacob-ramsey": {
   "club": "Newcastle United FC",
@@ -7780,8 +7796,8 @@
   "league": "English League Players",
   "name": "Jaden Philogene",
   "pos": "Forward",
-  "since": "2026-12-23",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "jae-sung-lee": {
   "club": "1. FSV Mainz 05",
@@ -7820,8 +7836,8 @@
   "league": "English League Players",
   "name": "Jaka Bijol",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "jake-bidwell": {
   "club": "Coventry City FC",
@@ -7884,8 +7900,8 @@
   "league": "English League Players",
   "name": "James McAtee",
   "pos": "Midfielder",
-  "since": "2026-12-21",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "james-mcconnell": {
   "club": "Liverpool FC",
@@ -8708,8 +8724,8 @@
   "league": "English League Players",
   "name": "Joe Gelhardt",
   "pos": "Forward",
-  "since": "2026-12-23",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "joe-gomez": {
   "club": "Liverpool FC",
@@ -9404,8 +9420,8 @@
   "league": "English League Players",
   "name": "Joshua King",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "joshua-kofi-acheampong": {
   "club": "Chelsea FC",
@@ -10372,8 +10388,8 @@
   "league": "English League Players",
   "name": "Ryan Sessegnon",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "kristoffer-vassbakk-ajer": {
   "club": "Brentford FC",
@@ -11732,8 +11748,8 @@
   "league": "English League Players",
   "name": "Manuel Ángel",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "manuel-bueno-sebastian": {
   "club": "Sevilla FC",
@@ -12604,8 +12620,8 @@
   "league": "English League Players",
   "name": "Matthew Grimes",
   "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "matt-targett": {
   "club": "Hull City AFC",
@@ -12692,8 +12708,8 @@
   "league": "English League Players",
   "name": "Matthijs de Ligt",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "matthis-abline": {
   "club": "AS Monaco",
@@ -12804,8 +12820,8 @@
   "league": "English League Players",
   "name": "Maxence Lacroix",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "maxim-de-cuyper": {
   "club": "Brighton & Hove Albion FC",
@@ -13052,8 +13068,8 @@
   "league": "English League Players",
   "name": "Michael Keane",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "michael-mark-paul-laffey": {
   "club": "Liverpool FC",
@@ -13132,8 +13148,8 @@
   "league": "English League Players",
   "name": "Michele Di Gregorio",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "mick-schmetgens": {
   "club": "SV Werder Bremen",
@@ -14556,16 +14572,16 @@
   "league": "English League Players",
   "name": "Oliver McBurnie",
   "pos": "Forward",
-  "since": "2026-12-21",
-  "tier": "IMPACT"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "olivier-boscagli": {
   "club": "Brighton & Hove Albion FC",
   "league": "English League Players",
   "name": "Olivier Boscagli",
   "pos": "Defender",
-  "since": "2026-12-19",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "IMPACT"
  },
  "olivier-deman": {
   "club": "SV Werder Bremen",
@@ -14604,8 +14620,8 @@
   "league": "English League Players",
   "name": "Tosin Adarabioyo",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "oluwatoyosi-joshua-adewale-ogunnaike": {
   "club": "Arsenal FC",
@@ -15044,8 +15060,8 @@
   "league": "English League Players",
   "name": "Pascal Struijk",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "IMPACT"
  },
  "pathe-ciss": {
   "club": "Rayo Vallecano",
@@ -15468,8 +15484,8 @@
   "league": "English League Players",
   "name": "Quinten Timber",
   "pos": "Midfielder",
-  "since": "2026-11-07",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "rael-tshimbela-nakuzola": {
   "club": "1. FSV Mainz 05",
@@ -16060,8 +16076,8 @@
   "league": "English League Players",
   "name": "Robin Roefs",
   "pos": "Goalkeeper",
-  "since": "2026-11-02",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "IMPACT"
  },
  "robin-zentner": {
   "club": "1. FSV Mainz 05",
@@ -17316,8 +17332,8 @@
   "league": "English League Players",
   "name": "Sven Botman",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "sven-michel": {
   "club": "SC Paderborn 07",
@@ -17380,8 +17396,8 @@
   "league": "English League Players",
   "name": "Takehiro Tomiyasu",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "takumi-minamino": {
   "club": "AS Monaco",
@@ -18084,8 +18100,8 @@
   "league": "English League Players",
   "name": "Tyrick Mitchell",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "tyrique-george": {
   "club": "Everton FC",
@@ -18164,8 +18180,8 @@
   "league": "LALIGA EA Sports",
   "name": "Unai Santos",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": null
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "unai-simon-mendibil": {
   "club": "Athletic Club",
@@ -18244,8 +18260,8 @@
   "league": "English League Players",
   "name": "Tino Livramento",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "vanderson-de-oliveira-campos": {
   "club": "AS Monaco",
@@ -18532,8 +18548,8 @@
   "league": "English League Players",
   "name": "Wesley Fofana",
   "pos": "Defender",
-  "since": "2026-12-21",
-  "tier": "DNP"
+  "since": "2026-12-30",
+  "tier": "ROSTER"
  },
  "wibuala-junior-bita-bueto": {
   "club": "Real Racing Club de Santander",
@@ -18548,8 +18564,8 @@
   "league": "English League Players",
   "name": "Will Hughes",
   "pos": "Midfielder",
-  "since": "2026-12-21",
-  "tier": "ROSTER"
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "will-osula": {
   "club": "Newcastle United FC",
@@ -18668,8 +18684,8 @@
   "league": "LALIGA EA Sports",
   "name": "Xanet Oláiz",
   "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": null
+  "since": "2026-12-30",
+  "tier": "DNP"
  },
  "xaver-schlager": {
   "club": "Nottingham Forest FC",

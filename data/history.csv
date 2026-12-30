@@ -1262,3 +1262,44 @@ date,slug,joueur,club,championnat,ancien_tier,nouveau_tier,possede
 2026-12-24,nizar-el-jmili-ben-hamou,Nizar,Villarreal CF,LALIGA EA Sports,,DNP,
 2026-12-24,alassane-diatta,Alassane Diatta,Villarreal CF,LALIGA EA Sports,,DNP,
 2026-12-24,ruben-gomez-peris,Rubén Gómez,Villarreal CF,LALIGA EA Sports,,DNP,
+2026-12-30,xanet-olaiz-ibarzabal,Xanet Oláiz,D. Alavés,LALIGA EA Sports,,DNP,
+2026-12-30,unai-santos-maneru,Unai Santos,CA Osasuna,LALIGA EA Sports,,DNP,
+2026-12-30,aaron-ndive-mayol-de-la-cueva,Aaron Mayol,Valencia CF,LALIGA EA Sports,,ROSTER,
+2026-12-30,brian-djomeni-madjo,Brian Madjo,Aston Villa FC,English League Players,DNP,ROSTER,oui
+2026-12-30,ellery-balcombe,Ellery Balcombe,Brentford FC,English League Players,DNP,ROSTER,oui
+2026-12-30,pascal-struijk,Pascal Struijk,Brighton & Hove Albion FC,English League Players,ROSTER,IMPACT,oui
+2026-12-30,olivier-boscagli,Olivier Boscagli,Brighton & Hove Albion FC,English League Players,ROSTER,IMPACT,oui
+2026-12-30,maxence-lacroix,Maxence Lacroix,Chelsea FC,English League Players,DNP,ROSTER,oui
+2026-12-30,wesley-fofana,Wesley Fofana,Chelsea FC,English League Players,DNP,ROSTER,oui
+2026-12-30,tyrick-mitchell,Tyrick Mitchell,Crystal Palace FC,English League Players,DNP,ROSTER,oui
+2026-12-30,carlos-alcaraz,Carlos Alcaraz,Everton FC,English League Players,DNP,ROSTER,oui
+2026-12-30,manuel-angel-moran-ibanez,Manuel Ángel,Fulham FC,English League Players,DNP,ROSTER,oui
+2026-12-30,jaden-philogene-bidace,Jaden Philogene,Ipswich Town FC,English League Players,DNP,ROSTER,oui
+2026-12-30,fabian-lukas-schar,Fabian Schar,Newcastle United FC,English League Players,DNP,ROSTER,oui
+2026-12-30,jacob-murphy,Jacob Murphy,Newcastle United FC,English League Players,ROSTER,IMPACT,oui
+2026-12-30,james-mcatee,James McAtee,Nottingham Forest FC,English League Players,DNP,ROSTER,oui
+2026-12-30,robin-roefs,Robin Roefs,Sunderland AFC,English League Players,ROSTER,IMPACT,oui
+2026-12-30,conor-gallagher,Conor Gallagher,Tottenham Hotspur FC,English League Players,DNP,ROSTER,
+2026-12-30,francisco-evanilson-de-lima-barbosa,Evanilson,AFC Bournemouth,English League Players,IMPACT,ROSTER,
+2026-12-30,michele-di-gregorio,Michele Di Gregorio,AFC Bournemouth,English League Players,ROSTER,DNP,oui
+2026-12-30,matt-grimes,Matthew Grimes,Coventry City FC,English League Players,ROSTER,DNP,oui
+2026-12-30,will-hughes,Will Hughes,Crystal Palace FC,English League Players,ROSTER,DNP,oui
+2026-12-30,honest-ahanor,Honest Ahanor,Crystal Palace FC,English League Players,ROSTER,DNP,
+2026-12-30,takehiro-tomiyasu,Takehiro Tomiyasu,Crystal Palace FC,English League Players,ROSTER,DNP,oui
+2026-12-30,quinten-maduro,Quinten Timber,Crystal Palace FC,English League Players,ROSTER,DNP,oui
+2026-12-30,michael-keane,Michael Keane,Everton FC,English League Players,ROSTER,DNP,oui
+2026-12-30,joshua-king-2007-01-03,Joshua King,Fulham FC,English League Players,ROSTER,DNP,oui
+2026-12-30,bernd-leno,Bernd Leno,Fulham FC,English League Players,IMPACT,ROSTER,oui
+2026-12-30,kouassi-ryan-sessegnon,Ryan Sessegnon,Fulham FC,English League Players,ROSTER,DNP,oui
+2026-12-30,oliver-mcburnie,Oliver McBurnie,Hull City AFC,English League Players,IMPACT,ROSTER,oui
+2026-12-30,joe-gelhardt,Joe Gelhardt,Hull City AFC,English League Players,ROSTER,DNP,oui
+2026-12-30,brenden-aaronson,Brenden Aaronson,Leeds United FC,English League Players,ROSTER,DNP,
+2026-12-30,jaka-bijol,Jaka Bijol,Leeds United FC,English League Players,ROSTER,DNP,oui
+2026-12-30,abduqodir-husanov,Abdukodir Khusanov,Manchester City FC,English League Players,IMPACT,ROSTER,
+2026-12-30,iliman-ndiaye,Iliman Ndiaye,Manchester City FC,English League Players,IMPACT,ROSTER,oui
+2026-12-30,matthijs-de-ligt,Matthijs de Ligt,Manchester United FC,English League Players,ROSTER,DNP,oui
+2026-12-30,bazoumana-toure,Bazoumana Touré,Newcastle United FC,English League Players,ROSTER,DNP,oui
+2026-12-30,sven-botman,Sven Botman,Newcastle United FC,English League Players,ROSTER,DNP,oui
+2026-12-30,valentino-livramento,Tino Livramento,Newcastle United FC,English League Players,ROSTER,DNP,oui
+2026-12-30,dayann-methalie,Dayann Méthalie,Sunderland AFC,English League Players,ROSTER,DNP,
+2026-12-30,oluwatosin-adarabioyo,Tosin Adarabioyo,Tottenham Hotspur FC,English League Players,ROSTER,DNP,oui
