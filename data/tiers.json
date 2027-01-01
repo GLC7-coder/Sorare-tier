@@ -2223,6 +2223,14 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
+ "axel-werner": {
+  "club": "Elche CF",
+  "league": "LALIGA EA Sports",
+  "name": "Axel Werner",
+  "pos": "Goalkeeper",
+  "since": "2027-01-01",
+  "tier": null
+ },
  "axel-witsel": {
   "club": "OGC Nice",
   "league": "Ligue 1",
@@ -3341,6 +3349,14 @@
   "name": "Chidera Ejuke",
   "pos": "Forward",
   "since": "2026-11-02",
+  "tier": "ROSTER"
+ },
+ "chiedozie-ogbene": {
+  "club": "Ipswich Town FC",
+  "league": "English League Players",
+  "name": "Chiedozie Ogbene",
+  "pos": "Forward",
+  "since": "2027-01-01",
   "tier": "ROSTER"
  },
  "chizaram-nathan-rowland-ezenwata": {
@@ -4543,6 +4559,14 @@
   "since": "2026-12-21",
   "tier": "DNP"
  },
+ "djylian-n-guessan": {
+  "club": "Liverpool FC",
+  "league": "English League Players",
+  "name": "Djylian N´Guessan",
+  "pos": "Forward",
+  "since": "2027-01-01",
+  "tier": "DNP"
+ },
  "domingos-andre-ribeiro-almeida": {
   "club": "Real Racing Club de Santander",
   "league": "LALIGA EA Sports",
@@ -5711,14 +5735,6 @@
   "since": "2026-11-02",
   "tier": "ROSTER"
  },
- "finn-dominik-porath": {
-  "club": "FC Schalke 04",
-  "league": "Bundesliga",
-  "name": "Finn Porath",
-  "pos": "Midfielder",
-  "since": "2026-11-02",
-  "tier": "DNP"
- },
  "finn-jeltsch": {
   "club": "VfB Stuttgart",
   "league": "Bundesliga",
@@ -5856,7 +5872,7 @@
   "tier": "IMPACT"
  },
  "formose-mendy-2001-01-02": {
-  "club": "FC Lorient",
+  "club": "Angers SCO",
   "league": "Ligue 1",
   "name": "Formose Mendy",
   "pos": "Defender",
@@ -7190,6 +7206,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "ignacio-miramon": {
+  "club": "LOSC Lille",
+  "league": "Ligue 1",
+  "name": "Ignacio Miramón",
+  "pos": "Midfielder",
+  "since": "2027-01-01",
+  "tier": null
  },
  "igor-guilherme-barbosa-da-paixao": {
   "club": "Olympique de Marseille",
@@ -9647,14 +9671,6 @@
   "since": "2026-11-02",
   "tier": "STAR"
  },
- "julian-araujo": {
-  "club": "AFC Bournemouth",
-  "league": "English League Players",
-  "name": "Julián Araujo",
-  "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "DNP"
- },
  "julian-ariel-vignolo": {
   "club": "Toulouse FC",
   "league": "Ligue 1",
@@ -10871,6 +10887,14 @@
   "since": "2026-11-02",
   "tier": "IMPACT"
  },
+ "louey-ben-farhat": {
+  "club": "Sport-Club Freiburg",
+  "league": "Bundesliga",
+  "name": "Louey Ben Farhat",
+  "pos": "Midfielder",
+  "since": "2027-01-01",
+  "tier": "DNP"
+ },
  "louis-mafouta": {
   "club": "Le Mans FC",
   "league": "Ligue 1",
@@ -10989,6 +11013,14 @@
   "name": "Luca Philipp",
   "pos": "Goalkeeper",
   "since": "2026-11-02",
+  "tier": "DNP"
+ },
+ "luca-podlech": {
+  "club": "FC Schalke 04",
+  "league": "Bundesliga",
+  "name": "Luca Podlech",
+  "pos": "Goalkeeper",
+  "since": "2027-01-01",
   "tier": "DNP"
  },
  "luca-reggiani": {
@@ -11222,6 +11254,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "luis-eduardo-soares-da-silva": {
+  "club": "Nottingham Forest FC",
+  "league": "English League Players",
+  "name": "Cuiabano",
+  "pos": "Defender",
+  "since": "2027-01-01",
+  "tier": "DNP"
  },
  "luis-engelns": {
   "club": "TSG Hoffenheim",
@@ -12623,6 +12663,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "matt-turner": {
+  "club": "Olympique Lyonnais",
+  "league": "Ligue 1",
+  "name": "Matt Turner",
+  "pos": "Goalkeeper",
+  "since": "2027-01-01",
+  "tier": "ROSTER"
+ },
  "matteo-prati": {
   "club": "Real Racing Club de Santander",
   "league": "LALIGA EA Sports",
@@ -12726,6 +12774,14 @@
   "pos": "Midfielder",
   "since": "2026-11-02",
   "tier": "ROSTER"
+ },
+ "matty-jacob": {
+  "club": "Hull City AFC",
+  "league": "English League Players",
+  "name": "Matthew Jacob",
+  "pos": "Defender",
+  "since": "2027-01-01",
+  "tier": "DNP"
  },
  "matvey-safonov": {
   "club": "Paris Saint-Germain",
@@ -15703,6 +15759,14 @@
   "since": "2026-11-02",
   "tier": "DNP"
  },
+ "ray-kendry-paez-andrade": {
+  "club": "Chelsea FC",
+  "league": "English League Players",
+  "name": "Kendry Páez",
+  "pos": "Midfielder",
+  "since": "2027-01-01",
+  "tier": "ROSTER"
+ },
  "rayan-ait-nouri": {
   "club": "Manchester City FC",
   "league": "English League Players",
@@ -15910,14 +15974,6 @@
   "pos": "Defender",
   "since": "2026-11-02",
   "tier": "ROSTER"
- },
- "richarlison-de-andrade": {
-  "club": "Tottenham Hotspur FC",
-  "league": "English League Players",
-  "name": "Richarlison",
-  "pos": "Forward",
-  "since": "2026-11-02",
-  "tier": "DNP"
  },
  "rico-henry": {
   "club": "Brentford FC",
@@ -17758,14 +17814,6 @@
   "pos": "Forward",
   "since": "2026-11-02",
   "tier": "ROSTER"
- },
- "tim-oermann": {
-  "club": "Bayer 04 Leverkusen",
-  "league": "Bundesliga",
-  "name": "Tim Oermann",
-  "pos": "Defender",
-  "since": "2026-11-02",
-  "tier": "DNP"
  },
  "tim-schnitzer": {
   "club": "FC Augsburg",
